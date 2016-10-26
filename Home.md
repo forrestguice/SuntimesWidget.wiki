@@ -1,8 +1,13 @@
-Welcome to the SuntimesWidget wiki!
+some random project docs, procedural stuff, and guidelines
 
-Random project documentation here...
+## Release Cycle
 
-## How to Cut a release
+There isn't a release cycle, but commits to master should be tagged _early and often_. For this project that means:
+
+* _at least_ once a month
+* _at most_ once every 2 weeks
+
+## How to Cut a Release
 
 1. create a release branch (`prep-release-v#`).
 2. increment `versionCode` and `versionName`; commit.
