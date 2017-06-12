@@ -20,4 +20,4 @@ There isn't a release cycle, but commits to master should be tagged _early and o
 8. draft a new release; browse the tracker / commit history and add a note summarizing each issue (or major commit).
 9. publish the release; each release is tagged with `v<major>.<minor>.<patch>`.
 10. wait for fdroid to detect the new release (usually within 24 - 48hrs)
-   * monitor the fdroid wiki page for build errors (https://f-droid.org/wiki/page/com.forrestguice.suntimeswidget/lastbuild_7).
+   * monitor the fdroid wiki page for build errors (https://f-droid.org/wiki/index.php?title=com.forrestguice.suntimeswidget/lastbuild&redirect=no).
