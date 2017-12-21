@@ -5,7 +5,7 @@ some random project docs, procedural stuff, and guidelines
 There isn't a release cycle, but commits to master should be tagged _early and often_. For this project that means:
 
 * _at least_ once a month
-* _at most_ once every 2 weeks
+* _at most_ once a week
 
 ## How to Cut a Release
 
