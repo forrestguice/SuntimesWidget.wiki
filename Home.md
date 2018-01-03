@@ -19,5 +19,5 @@ There isn't a release cycle, but commits to master should be tagged _early and o
 7. create a pull request; merge `prep-release` into `master` (and cleanup / delete it).
 8. draft a new release; browse the tracker / commit history and add a note summarizing each issue (or major commit).
 9. publish the release; each release is tagged with `v<major>.<minor>.<patch>`.
-10. wait for fdroid to detect the new release (usually within 24 - 48hrs)
-   * monitor the fdroid wiki page for build errors (https://f-droid.org/wiki/index.php?title=com.forrestguice.suntimeswidget/lastbuild&redirect=no).
+10. attach signatures to download artifacts (https://wiki.debian.org/Creating%20signed%20GitHub%20releases)
+11. wait for fdroid to detect the new release; monitor the fdroid wiki page for build errors (https://f-droid.org/wiki/index.php?title=com.forrestguice.suntimeswidget/lastbuild&redirect=no).
