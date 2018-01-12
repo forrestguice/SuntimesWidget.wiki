@@ -7,3 +7,10 @@
 <img src="https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/res/drawable-nodpi/widget1_preview.png" align="center"></img>
 <img src="https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/res/drawable-nodpi/widget2_preview.png" align="center"></img>
 
+## Generating Screenshots
+
+1. Connect a device/emulator to adb.
+2. Run the SuntimesScreenshots instrumentation test:
+`gradlew connectedAndroidTest -Pandroid.testInstrumentationRunnerArguments.class='com.forrestguice.suntimeswidget.SuntimesScreenshots'`
+3. Copy files from the device (saved to
+`SD card\Android\data\com.forrestguice.suntimeswidget\files\Pictures\test-screenshots\<version>\<locale>`).
