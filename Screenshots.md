@@ -10,7 +10,8 @@
 ## Generating Screenshots
 
 1. Connect a device/emulator to adb.
+`adb devices`
 2. Run the SuntimesScreenshots instrumentation test:
 `gradlew connectedAndroidTest -Pandroid.testInstrumentationRunnerArguments.class='com.forrestguice.suntimeswidget.SuntimesScreenshots'`
-3. Copy files from the device (saved to
-`SD card\Android\data\com.forrestguice.suntimeswidget\files\Pictures\test-screenshots\<version>\<locale>`).
+3. Copy files from the device.
+`adb pull sdcard/Android/data/com.forrestguice.suntimeswidget/files/Pictures/test-screenshots/<version>/<locale>`
