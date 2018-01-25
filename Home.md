@@ -21,3 +21,9 @@ There isn't a release cycle, but commits to master should be tagged _early and o
 9. publish the release; each release is tagged with `v<major>.<minor>.<patch>`.
 10. attach signatures to download artifacts (https://wiki.debian.org/Creating%20signed%20GitHub%20releases)
 11. wait for fdroid to detect the new release; monitor the fdroid wiki page for build errors (https://f-droid.org/wiki/index.php?title=com.forrestguice.suntimeswidget/lastbuild&redirect=no).
+
+## F-Droid Links
+* Repository page: https://f-droid.org/en/packages/com.forrestguice.suntimeswidget/
+* Technical info: https://f-droid.org/wiki/page/com.forrestguice.suntimeswidget
+* Build Metadata: https://gitlab.com/fdroid/fdroiddata/blob/master/metadata/com.forrestguice.suntimeswidget.txt
+* Last Build: https://f-droid.org/wiki/index.php?title=com.forrestguice.suntimeswidget/lastbuild&redirect=no
