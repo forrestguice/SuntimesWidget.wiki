@@ -23,6 +23,7 @@ There isn't a release cycle, but commits to master should be tagged _early and o
 11. wait for fdroid to detect the new release; monitor the fdroid wiki page for build errors (https://f-droid.org/wiki/index.php?title=com.forrestguice.suntimeswidget/lastbuild&redirect=no).
 
 ## F-Droid Links
+* Status page: https://f-droid.org/wiki/page/Main_Page
 * Repository page: https://f-droid.org/en/packages/com.forrestguice.suntimeswidget/
 * Technical info: https://f-droid.org/wiki/page/com.forrestguice.suntimeswidget
 * Build Metadata: https://gitlab.com/fdroid/fdroiddata/blob/master/metadata/com.forrestguice.suntimeswidget.txt
