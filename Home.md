@@ -6,6 +6,7 @@ There isn't a release cycle, but commits to master should be tagged _early and o
 
 * _at least_ once a month
 * _at most_ once a week
+* _no more_ than once per F-Droid checkupdate cycle (https://f-droid.org/wiki/page/checkupdates)
 
 ## How to Cut a Release
 
