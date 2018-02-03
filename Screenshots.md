@@ -17,3 +17,7 @@
 `gradlew connectedAndroidTest -Pandroid.testInstrumentationRunnerArguments.class='com.forrestguice.suntimeswidget.SuntimesScreenshots'`
 3. Copy files from the device.
 `adb pull sdcard/Android/data/com.forrestguice.suntimeswidget/files/Pictures/test-screenshots/<version>/<locale>`
+
+## Misc
+
+https://gist.github.com/joncardasis/e6494afd538a400722545163eb2e1fa5
