@@ -1,22 +1,19 @@
-# Latest Release #
+# Latest Release
 
 [![GitHub release](https://img.shields.io/github/release/forrestguice/SuntimesWidget.svg)](https://github.com/forrestguice/SuntimesWidget/releases)
 [![GitHub Release Date](https://img.shields.io/github/release-date/forrestguice/suntimeswidget.svg)]()
 
-<img src="https://f-droid.org/badge/get-it-on.png" alt="Get it on F-Droid" height="80"/></a>
-
-## F-Droid Links
+### F-Droid Links
 * Repository page: https://f-droid.org/en/packages/com.forrestguice.suntimeswidget/
 * Technical info: https://f-droid.org/wiki/page/com.forrestguice.suntimeswidget
 * Build Metadata: https://gitlab.com/fdroid/fdroiddata/blob/master/metadata/com.forrestguice.suntimeswidget.txt
 * Last Build: https://f-droid.org/wiki/index.php?title=com.forrestguice.suntimeswidget/lastbuild&redirect=no
 * F-Droid Status page: https://f-droid.org/wiki/page/Main_Page
 ---
-# Procedural Stuff #
+
+# Release Cycle
 [![Github commits (since latest release)](https://img.shields.io/github/commits-since/forrestguice/suntimeswidget/latest.svg)]()
 [![GitHub last commit](https://img.shields.io/github/last-commit/forrestguice/suntimeswidget.svg)]()
-
-## Release Cycle
 
 There isn't a release cycle, but commits to master should be tagged _early and often_. For this project that means:
 
