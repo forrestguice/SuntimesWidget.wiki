@@ -1,6 +1,6 @@
 # Suntimes
 
-<a href="https://f-droid.org/en/packages/com.forrestguice.suntimeswidget/"><img src="https://f-droid.org/badge/get-it-on.png" alt="Get it on F-Droid" height="80" align="left" /></a>
+<a href="https://f-droid.org/en/packages/com.forrestguice.suntimeswidget/"><img src="https://f-droid.org/badge/get-it-on.png" alt="Get it on F-Droid" height="72" align="left" /></a>
 
 Android app (and widget collection) that displays sunlight and moonlight times for a given location.
 
