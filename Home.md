@@ -1,16 +1,22 @@
+# Suntimes
+Android app (and widget collection) that displays sunlight and moonlight times for a given location.
+
+<a href="https://f-droid.org/en/packages/com.forrestguice.suntimeswidget/"><img src="https://f-droid.org/badge/get-it-on.png" alt="Get it on F-Droid" height="56" /></a>
+
 [![GitHub release](https://img.shields.io/github/release/forrestguice/SuntimesWidget.svg)](https://github.com/forrestguice/SuntimesWidget/releases)
 [![GitHub Release Date](https://img.shields.io/github/release-date/forrestguice/suntimeswidget.svg)]()
 
-<a href="https://f-droid.org/en/packages/com.forrestguice.suntimeswidget/"><img src="https://f-droid.org/badge/get-it-on.png" alt="Get it on F-Droid" height="80"/></a>
+***
 
-# Donations
-Do you find value in this software? Please pay as you feel. 
+
+## Donations
+Do you find value in this software? `Please pay as you feel`. 
 
 [![paypal](https://www.paypalobjects.com/webstatic/en_US/i/btn/png/silver-rect-paypal-26px.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NZJ5FJBCKY6K2) [![Flattr this git repo](http://api.flattr.com/button/flattr-badge-large.png)](https://flattr.com/submit/auto?user_id=forrestguice&url=https://github.com/forrestguice/SuntimesWidget&title=Suntimes&tags=github&category=software)
 
-Your monetary contributions are highly appreciated, and help make work on this project possible.
+Your monetary contributions are highly appreciated, and help make work on this project possible. 
 
-# Philosophy
+## Philosophy
 To create an application that is:
 
 1) **high quality**: solves a problem with well defined scope (and solves it well).
