@@ -14,6 +14,7 @@
 # Release Cycle
 [![Github commits (since latest release)](https://img.shields.io/github/commits-since/forrestguice/suntimeswidget/latest.svg)]()
 [![GitHub last commit](https://img.shields.io/github/last-commit/forrestguice/suntimeswidget.svg)]()
+[![Build Status](https://travis-ci.org/forrestguice/SuntimesWidget.svg?branch=master)](https://travis-ci.org/forrestguice/SuntimesWidget)
 
 There isn't a release cycle, but commits to master should be tagged _early and often_. For this project that means:
 
