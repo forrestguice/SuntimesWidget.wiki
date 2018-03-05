@@ -1,13 +1,13 @@
 # Suntimes
 Android app (and widget collection) that displays sunlight and moonlight times for a given location.
 
-<a href="https://f-droid.org/en/packages/com.forrestguice.suntimeswidget/"><img src="https://f-droid.org/badge/get-it-on.png" alt="Get it on F-Droid" height="56" /></a>
+<a href="https://f-droid.org/en/packages/com.forrestguice.suntimeswidget/"><img src="https://f-droid.org/badge/get-it-on.png" alt="Get it on F-Droid" height="40" style="margin:0px 50px" /></a>
+
+Displays sunrise and sunset, twilight (civil / nautical / astronomical), blue
+and golden hour, the solstices and equinoxes, moonrise and moonset, moon phases and illumination.
 
 [![GitHub release](https://img.shields.io/github/release/forrestguice/SuntimesWidget.svg)](https://github.com/forrestguice/SuntimesWidget/releases)
 [![GitHub Release Date](https://img.shields.io/github/release-date/forrestguice/suntimeswidget.svg)]()
-
-***
-
 
 ## Donations
 Do you find value in this software? `Please pay as you feel`. 
