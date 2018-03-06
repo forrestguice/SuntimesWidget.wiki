@@ -2,6 +2,8 @@
 
 <a href="https://f-droid.org/en/packages/com.forrestguice.suntimeswidget/"><img src="https://f-droid.org/badge/get-it-on.png" alt="Get it on F-Droid" height="72" align="left" /></a>
 
+<a href="https://github.com/forrestguice/SuntimesWidget/wiki/Screenshots"><img alt="screenshot1" src='https://github.com/forrestguice/SuntimesWidget/blob/docs/doc/screenshots/v0.7.0/en/activity-main0-dark.png' width="280px" align="right" alt="screenshot" /></a>
+
 Android app (and widget collection) that displays sunlight and moonlight times for a given location.
 
 Displays sunrise and sunset, twilight (civil / nautical / astronomical), blue
@@ -10,8 +12,9 @@ and golden hour, the solstices and equinoxes, moonrise and moonset, moon phases 
 [![GitHub release](https://img.shields.io/github/release/forrestguice/SuntimesWidget.svg)](https://github.com/forrestguice/SuntimesWidget/releases)
 [![GitHub Release Date](https://img.shields.io/github/release-date/forrestguice/suntimeswidget.svg)]()
 
+
 ## Donations
-<img alt="screenshot1" src='https://github.com/forrestguice/SuntimesWidget/blob/docs/doc/screenshots/v0.7.0/en/activity-main0-dark.png' width="280px" align="right" />
+
 
 Do you find value in this software?
 `Please pay as you feel`. 
