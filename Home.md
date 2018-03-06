@@ -4,10 +4,10 @@
 
 Android app (and widget collection) that displays sunlight and moonlight times for a given location.
 
-<a href="https://github.com/forrestguice/SuntimesWidget/wiki/Screenshots"><img alt="screenshot1" src='https://github.com/forrestguice/SuntimesWidget/blob/docs/doc/screenshots/v0.7.0/en/activity-main0-dark.png' width="280px" align="right" alt="screenshot" /></a>
-
 Displays sunrise and sunset, twilight (civil / nautical / astronomical), blue
 and golden hour, the solstices and equinoxes, moonrise and moonset, moon phases and illumination.
+
+<a href="https://github.com/forrestguice/SuntimesWidget/wiki/Screenshots"><img alt="screenshot1" src='https://github.com/forrestguice/SuntimesWidget/blob/docs/doc/screenshots/v0.7.0/en/activity-main0-dark.png' width="280px" align="right" alt="screenshot" /></a>
 
 [![GitHub release](https://img.shields.io/github/release/forrestguice/SuntimesWidget.svg)](https://github.com/forrestguice/SuntimesWidget/releases)
 [![GitHub Release Date](https://img.shields.io/github/release-date/forrestguice/suntimeswidget.svg)]()
