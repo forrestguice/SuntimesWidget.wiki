@@ -11,6 +11,8 @@ and golden hour, the solstices and equinoxes, moonrise and moonset, moon phases 
 [![GitHub Release Date](https://img.shields.io/github/release-date/forrestguice/suntimeswidget.svg)]()
 
 ## Donations
+<img alt="screenshot1" src='https://github.com/forrestguice/SuntimesWidget/blob/docs/doc/screenshots/v0.7.0/en/activity-main0-dark.png' width="280px" align="right" />
+
 Do you find value in this software?
 `Please pay as you feel`. 
 
@@ -18,6 +20,8 @@ Do you find value in this software?
 &nbsp;[![Flattr this git repo](http://api.flattr.com/button/flattr-badge-large.png)](https://flattr.com/submit/auto?user_id=forrestguice&url=https://github.com/forrestguice/SuntimesWidget&title=Suntimes&tags=github&category=software)
 
 Your monetary contributions are highly appreciated, and help make work on this project possible. 
+
+
 
 ## Philosophy
 To create an application that is:
