@@ -1,5 +1,3 @@
-# Translations
-
 |Language   | tag   |   | # TODO | Last Updated | updated ver | added ver |
 |-----------|-------|---|--------|--------------|-------------|-----------|
 |Catalan    | ca    |   | 78     | 2018-01-23   | v0.6.1      | v0.6.1    |
