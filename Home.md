@@ -1,6 +1,6 @@
 # Suntimes
 
-<img src="https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/res/mipmap-xxhdpi/ic_suntimes.png" alt="Suntimes" align="left" />
+<a href="https://github.com/forrestguice/SuntimesWidget"><img src="https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/res/mipmap-xxhdpi/ic_suntimes.png" alt="Suntimes" align="left" /></a>
 
 Android app (and widget collection) that displays sunlight and moonlight times for a given location.
 
