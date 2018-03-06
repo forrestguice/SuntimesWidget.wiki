@@ -10,7 +10,7 @@ and golden hour, the solstices and equinoxes, moonrise and moonset, moon phases 
 <a href="https://github.com/forrestguice/SuntimesWidget/wiki/Screenshots"><img alt="screenshot1" src='https://github.com/forrestguice/SuntimesWidget/blob/docs/doc/screenshots/v0.7.0/en/activity-main0-dark.png' width="280px" align="right" alt="screenshot" /></a>
 
 [![GitHub release](https://img.shields.io/github/release/forrestguice/SuntimesWidget.svg)](https://github.com/forrestguice/SuntimesWidget/releases)
-[![GitHub Release Date](https://img.shields.io/github/release-date/forrestguice/suntimeswidget.svg)]()
+[![GitHub Release Date](https://img.shields.io/github/release-date/forrestguice/suntimeswidget.svg)](https://github.com/forrestguice/SuntimesWidget/wiki/Releases)
 
 
 ## Donations
