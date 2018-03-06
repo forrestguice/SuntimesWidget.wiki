@@ -36,3 +36,15 @@ There isn't a release cycle, but commits to master should be tagged _early and o
 9. publish the release; each release is tagged with `v<major>.<minor>.<patch>`.
 10. attach signatures to download artifacts (https://wiki.debian.org/Creating%20signed%20GitHub%20releases)
 11. wait for fdroid to detect the new release; monitor the fdroid wiki page for build errors (https://f-droid.org/wiki/index.php?title=com.forrestguice.suntimeswidget/lastbuild&redirect=no).
+
+
+## To Generate Screenshots
+
+1. Connect a device/emulator to adb.
+`adb devices`
+2. Run the SuntimesScreenshots instrumentation test:
+`gradlew connectedAndroidTest -Pandroid.testInstrumentationRunnerArguments.class='com.forrestguice.suntimeswidget.SuntimesScreenshots'`
+3. Copy files from the device.
+`adb pull sdcard/Android/data/com.forrestguice.suntimeswidget/files/Pictures/test-screenshots/<version>/<locale>`
+4. Upload select files to docs branch; see https://gist.github.com/joncardasis/e6494afd538a400722545163eb2e1fa5.
+
