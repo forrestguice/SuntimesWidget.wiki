@@ -1,4 +1,4 @@
-|Language   | tag   |   | # TODO | Last Updated | last update | since ver |
+|Language   | tag   |   | # TODO | Last Updated | last update | since     |
 |-----------|-------|---|--------|--------------|-------------|-----------|
 |Catalan    | ca    |   | 78     | 2018-01-23   | v0.6.1      | v0.6.1    |
 |Esperanto  | eo    |   | 0      | 2018-02-28   | v0.7.1      | v0.2.0    |
