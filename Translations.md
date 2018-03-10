@@ -5,7 +5,7 @@
 |French     | fr    |   | 177    | 2017-06-12   | v0.4.0      | v0.4.0    |
 |German     | de    |   | 191    | 2016-07-21   | v0.1.1      | v0.1.1    |
 |Hungarian  | hu    |   | 165    | 2017-11-18   | v0.5.0      | v0.5.0    |
-|Polish     | pl    |   | 0      | 2018-02-28   | v0.7.1      | v0.2.0    |
+|[Polish](https://github.com/forrestguice/SuntimesWidget/tree/docs/doc/screenshots/v0.7.0/pl)     | pl    |   | 0      | 2018-02-28   | v0.7.1      | v0.2.0    |
 |Spanish    | es-ES |   | 80     | 2018-01-23   | v0.6.1      | v0.6.1    |
 
 ## Credits
