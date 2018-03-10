@@ -6,7 +6,7 @@
 |[German](https://github.com/forrestguice/SuntimesWidget/tree/docs/doc/screenshots/v0.6.2/deo/activity-main0-dark.png)     | de    |   | 191    | 2016-07-21   | v0.1.1      | v0.1.1    |
 |[Hungarian](https://github.com/forrestguice/SuntimesWidget/tree/docs/doc/screenshots/v0.6.2/hu/activity-main0-dark.png)  | hu    |   | 165    | 2017-11-18   | v0.5.0      | v0.5.0    |
 |[Polish](https://github.com/forrestguice/SuntimesWidget/tree/docs/doc/screenshots/v0.7.0/pl/activity-main0-dark.png)     | pl    |   | 0      | 2018-02-28   | v0.7.1      | v0.2.0    |
-|[Spanish](https://github.com/forrestguice/SuntimesWidget/tree/docs/doc/screenshots/v0.6.2/es/activity-main0-dark.png)    | es-ES |   | 80     | 2018-01-23   | v0.6.1      | v0.6.1    |
+|[Spanish](https://github.com/forrestguice/SuntimesWidget/tree/docs/doc/screenshots/v0.6.2/es_ES/activity-main0-dark.png)    | es-ES |   | 80     | 2018-01-23   | v0.6.1      | v0.6.1    |
 
 ## Credits
 
