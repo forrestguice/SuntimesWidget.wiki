@@ -48,3 +48,7 @@ There isn't a release cycle, but commits to master should be tagged _early and o
 `adb pull sdcard/Android/data/com.forrestguice.suntimeswidget/files/Pictures/test-screenshots/<version>/<locale>`
 4. Upload select files to docs branch; see https://gist.github.com/joncardasis/e6494afd538a400722545163eb2e1fa5.
 
+## Release Testing
+
+Useful Resources
+* [Samsung Remote Test Lab](http://developer.samsung.com/rtlLanding.do) .. free remote testing on Samsung devices
