@@ -4,7 +4,7 @@
 
 Android app (and widget collection) that displays sunlight and moonlight times for a given location.
 
-<a href="https://github.com/forrestguice/SuntimesWidget/wiki/Screenshots"><img alt="screenshot1" src='https://github.com/forrestguice/SuntimesWidget/blob/docs/doc/screenshots/v0.7.0/en/activity-main0-dark.png' width="260px" align="right" alt="screenshot" /></a>
+<a href="https://github.com/forrestguice/SuntimesWidget/wiki/Screenshots"><img alt="screenshot1" src='https://github.com/forrestguice/SuntimesWidget/blob/docs/doc/screenshots/v0.8.0/en/activity-main0-dark.png' width="260px" align="right" alt="screenshot" /></a>
 
 <a href="https://f-droid.org/en/packages/com.forrestguice.suntimeswidget/"><img src="https://f-droid.org/badge/get-it-on.png" alt="Get it on F-Droid" height="72" /></a>
 
