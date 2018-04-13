@@ -46,7 +46,7 @@ There isn't a set release cycle, but commits to master should be tagged _early a
 `gradlew connectedAndroidTest -Pandroid.testInstrumentationRunnerArguments.class='com.forrestguice.suntimeswidget.SuntimesScreenshots'`
 3. Copy files from the device.
 `adb pull sdcard/Android/data/com.forrestguice.suntimeswidget/files/Pictures/test-screenshots/<version>/<locale>`
-4. Upload select files to docs branch; see https://gist.github.com/joncardasis/e6494afd538a400722545163eb2e1fa5.
+4. Upload select files to gh-pages branch; see https://gist.github.com/joncardasis/e6494afd538a400722545163eb2e1fa5.
 
 ## Release Testing
 
