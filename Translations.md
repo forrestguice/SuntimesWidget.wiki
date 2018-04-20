@@ -16,5 +16,6 @@
 * French translation by **<u>Jej</u>**.<br/>
 * Hungarian translation by **<u>Erci</u>**.<br/>
 * Catalan and Spanish translations by **<u><a href="https://github.com/Raulvo">Raulvo</a></u>**.
+* Basque translation by **<u>beriain</u>**.
 
 See the [contribution guidelines](https://github.com/forrestguice/SuntimesWidget/blob/master/CONTRIBUTING.md#addTranslation) for adding new translations.
