@@ -51,4 +51,5 @@ There isn't a set release cycle, but commits to master should be tagged _early a
 ## Release Testing
 
 Useful Resources
-* [Samsung Remote Test Lab](http://developer.samsung.com/rtlLanding.do) .. free remote testing on Samsung devices
+* [Samsung Remote Test Lab](http://developer.samsung.com/rtlLanding.do) .. remote testing
+* [TestObject](https://app.testobject.com/) .. remote testing
