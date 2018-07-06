@@ -1,20 +1,20 @@
 |Language   | tag   |   | # TODO | Last Updated | last update | since     |
 |-----------|-------|---|--------|--------------|-------------|-----------|
-|[Basque](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.8.1/eu/activity-main0-dark.png)    | eu    |   | 0     | 2018-04-20   | v0.8.1      | v0.8.1    |
+|[Basque](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.8.1/eu/activity-main0-dark.png)    | eu    |   | -     | 2018-04-20   | v0.8.1      | v0.8.1    |
 |[Catalan](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.6.2/ca/activity-main0-dark.png)    | ca    |   | 113     | 2018-01-23   | v0.6.1      | v0.6.1    |
-|[Esperanto](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.8.0/eo/activity-main0-dark.png)  | eo    |   | 0      | 2018-04-08   | v0.8.0      | v0.2.0    |
-|[French](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.6.2/fr/activity-main0-dark.png)     | fr    |   | 212    | 2017-06-12   | v0.4.0      | v0.4.0    |
+|[Esperanto](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.8.0/eo/activity-main0-dark.png)  | eo    |   | -      | 2018-07-05   | v0.8.6      | v0.2.0    |
+|[French](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.6.2/fr/activity-main0-dark.png)     | fr    |   | -    | 2018-07-05   | v0.8.6      | v0.4.0    |
 |[German](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.8.1/de/activity-main0-dark.png)     | de    |   | 1    | 2018-04-15   | v0.8.1      | v0.1.1    |
 |[Hungarian](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.6.2/hu/activity-main0-dark.png)  | hu    |   | 201    | 2017-11-18   | v0.5.0      | v0.5.0    |
-|[Norwegian](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.8.3/nb/activity-main0-dark.png)     | nb    |   | #      | 2018-05-28   | v0.8.3      | v0.8.3    |
-|[Polish](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.8.0/pl/activity-main0-dark.png)     | pl    |   | 1      | 2018-04-08   | v0.8.0      | v0.2.0    |
+|[Norwegian](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.8.3/nb/activity-main0-dark.png)     | nb    |   | #      | 2018-07-05   | v0.8.6      | v0.8.3    |
+|[Polish](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.8.0/pl/activity-main0-dark.png)     | pl    |   | -      | 2018-07-05   | v0.8.6      | v0.2.0    |
 |[Spanish](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.6.2/es_ES/activity-main0-dark.png)    | es-ES |   | 115     | 2018-01-23   | v0.6.1      | v0.6.1    |
 
 ## Credits
 
 * German translation by **<u>Henrik "HerHde" Hüttemann</u>** and **<u>Wolkenschieber</u>**.<br/>
 * Polish and Esperanto translations by **<u>Verdulo</u>**.<br/>
-* French translation by **<u>Jej</u>**.<br/>
+* French translation by **<u>Jej</u>** and **<u>Aloha</u>**.<br/>
 * Hungarian translation by **<u>Erci</u>**.<br/>
 * Catalan and Spanish translations by **<u><a href="https://github.com/Raulvo">Raulvo</a></u>**.
 * Basque translation by **<u>beriain</u>**.
