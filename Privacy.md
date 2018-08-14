@@ -1,6 +1,10 @@
-## Permissions ##
+## Privacy and Permissions ##
 
-The app requires the following permissions...
+Suntimes does not collect, store, or transmit personal user data. It contains <b>no advertising</b>, <b>no analytics</b>, <b>no trackers</b>, and <b>no unnecessary permissions</b>. 
+
+The app is configured using location data. This information (and other configuration data used by the app) is stored locally and does not leave the device.
+
+The app uses the following permissions..
 
 |Permission||Since Version|
 |---|---|---|
