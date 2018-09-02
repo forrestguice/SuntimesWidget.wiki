@@ -1,5 +1,6 @@
 # Latest Release
 
+![F-Droid](https://img.shields.io/f-droid/v/com.forrestguice.suntimeswidget.svg)
 [![GitHub release](https://img.shields.io/github/release/forrestguice/SuntimesWidget.svg)](https://github.com/forrestguice/SuntimesWidget/releases)
 [![GitHub Release Date](https://img.shields.io/github/release-date/forrestguice/suntimeswidget.svg)]()
 
