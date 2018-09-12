@@ -13,6 +13,7 @@ and golden hour, the solstices and equinoxes, moonrise and moonset, moon phases 
 
 
 
+[![F-Droid](https://img.shields.io/f-droid/v/com.forrestguice.suntimeswidget.svg)](https://f-droid.org/en/packages/com.forrestguice.suntimeswidget/)
 [![GitHub release](https://img.shields.io/github/release/forrestguice/SuntimesWidget.svg)](https://github.com/forrestguice/SuntimesWidget/releases)
 [![GitHub Release Date](https://img.shields.io/github/release-date/forrestguice/suntimeswidget.svg)](https://github.com/forrestguice/SuntimesWidget/wiki/Releases)
 
