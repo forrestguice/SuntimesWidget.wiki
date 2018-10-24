@@ -22,6 +22,6 @@
 * Basque translation by **<u>beriain</u>**.
 * Norwegian translation by **<u>FTno</u>**.
 * Italian translation by **<u>Matteo Caoduro</u>**.
-* Traditinal Chinese translation by **<u>ft42</u>**.
+* Traditional Chinese translation by **<u>ft42</u>**.
 
 See the [contribution guidelines](https://github.com/forrestguice/SuntimesWidget/blob/master/CONTRIBUTING.md#addTranslation) for adding new translations.
