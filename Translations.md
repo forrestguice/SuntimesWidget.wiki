@@ -2,6 +2,7 @@
 |-----------|-------|---|--------|--------------|-------------|-----------|
 |[Basque](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.9.3/eu/activity-main0-dark.png)    | eu    |   | -     | 2018-04-20   | v0.8.1      | v0.8.1    |
 |[Catalan](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.9.3/ca/activity-main0-dark.png)    | ca    |   | 113     | 2018-01-23   | v0.6.1      | v0.6.1    |
+|[Chinese](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.9.4/zh/activity-main0-dark.png)    | zh-tw    |   |     | 2018-10-26   | v0.9.4      | v0.9.4    |
 |[Esperanto](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.9.3/eo/activity-main0-dark.png)  | eo    |   | -      | 2018-07-05   | v0.8.6      | v0.2.0    |
 |[French](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.9.3/fr/activity-main0-dark.png)     | fr    |   | -    | 2018-07-05   | v0.8.6      | v0.4.0    |
 |[German](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.9.3/de/activity-main0-dark.png)     | de    |   | 1    | 2018-04-15   | v0.8.1      | v0.1.1    |
@@ -21,5 +22,6 @@
 * Basque translation by **<u>beriain</u>**.
 * Norwegian translation by **<u>FTno</u>**.
 * Italian translation by **<u>Matteo Caoduro</u>**.
+* Traditinal Chinese translation by **<u>ft42</u>**.
 
 See the [contribution guidelines](https://github.com/forrestguice/SuntimesWidget/blob/master/CONTRIBUTING.md#addTranslation) for adding new translations.
