@@ -2,7 +2,7 @@
 |-----------|-------|---|--------|--------------|-------------|-----------|
 |[Basque](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.9.4/eu/activity-main0-dark.png)    | eu    |   | 52     | 2018-04-20   | v0.8.1      | v0.8.1    |
 |[Catalan](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.9.4/ca/activity-main0-dark.png)    | ca    |   | 2     | 2018-10-26   | v0.9.4      | v0.6.1    |
-|[Chinese](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.9.4/zh_tw/activity-main0-dark.png)    | zh-tw    |   | 1   | 2018-10-26   | v0.9.4      | v0.9.4    |
+|[Chinese](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.9.4/zh_TW/activity-main0-dark.png)    | zh-tw    |   | 1   | 2018-10-26   | v0.9.4      | v0.9.4    |
 |[Esperanto](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.9.4/eo/activity-main0-dark.png)  | eo    |   | 1      | 2018-07-05   | v0.8.6      | v0.2.0    |
 |[French](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.9.4/fr/activity-main0-dark.png)     | fr    |   | 59    | 2018-07-05   | v0.8.6      | v0.4.0    |
 |[German](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.9.4/de/activity-main0-dark.png)     | de    |   | 52    | 2018-04-15   | v0.8.1      | v0.1.1    |
