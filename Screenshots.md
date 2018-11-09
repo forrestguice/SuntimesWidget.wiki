@@ -3,7 +3,7 @@
 
 <img alt="screenshot1" src='https://github.com/forrestguice/SuntimesWidget/blob/gh-pages/doc/screenshots/v0.9.3/en/activity-main0-light.png' width="280px" />
 
-<img alt="screenshot1" src='https://user-images.githubusercontent.com/10246147/48219051-ae867d00-e348-11e8-9003-43866e99037f.png width="280px" />
+<img alt="screenshot1" src='https://user-images.githubusercontent.com/10246147/48219051-ae867d00-e348-11e8-9003-43866e99037f.png' width="280px" />
 
 ## Widgets
 <img width="128px" src="https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/res/drawable-nodpi/widget0_1x1_preview.png" align="center"></img>
