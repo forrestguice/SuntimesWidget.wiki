@@ -60,3 +60,4 @@ Ignore all warnings of deprecation and the lack of `download` buttons in the AVD
 1. Install the obsolete sdk platform (e.g. api10) using the SDK Manager. Unlike newer releases, the older sdks bundle a copy of the emulator image.
 2. Create a virtual device using the AVD Manager. When selecting the system image, select "other images". Ignore warnings of deprecation and the missing download links.
 3. Choose from the "Gingerbread" armeabi images until the "next" button enables (this is the only visual indication that the image is available).
+4. Run the emulator; you might need to `adb kill-server` and `adb start-server` before it shows up in the list of devices.
