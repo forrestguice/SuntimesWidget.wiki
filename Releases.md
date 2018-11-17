@@ -54,3 +54,9 @@ There isn't a set release cycle, but commits to master should be tagged _early a
 Useful Resources
 * [Samsung Remote Test Lab](http://developer.samsung.com/rtlLanding.do) .. remote testing
 * [TestObject](https://app.testobject.com/) .. remote testing
+
+### Testing on API 10
+Ignore all warnings of deprecation and the lack of `download` buttons in the AVD Manager, its still possible to create an obsolete virtual device for testing. While not immediately obvious (it wasn't for me), this is really easy:
+1. Install the obsolete sdk platform (e.g. api10) using the SDK Manager. Unlike newer releases, the older sdks bundle a copy of the emulator image.
+2. Create a virtual device using the AVD Manager. When selecting the system image, select "other images". Ignore warnings of deprecation and the missing download links.
+3. Choose from the "Gingerbread" armeabi images until the "next" button enables (this is the only visual indication that the image is available).
