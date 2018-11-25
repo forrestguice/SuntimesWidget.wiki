@@ -1,7 +1,10 @@
 # Public Interfaces
 
+* [Content Provider](#content-provider)
+* [SuntimesCalculator](#suntimescalculator)
+
 ## Content Provider
-A [ContentProvider](https://developer.android.com/guide/topics/providers/content-providers) permits outside access to implementations of the SuntimesCalculator interface (and supporting configuration data); _since v0.10.0_.
+A [ContentProvider](https://developer.android.com/guide/topics/providers/content-providers) permits third-party access to implementations of the SuntimesCalculator interface (and supporting configuration data); _since v0.10.0_.  
 
 See the [CalculatorProviderContract](https://github.com/forrestguice/SuntimesWidget/blob/contentprovider/app/src/main/java/com/forrestguice/suntimeswidget/calculator/CalculatorProviderContract.java) for more information.
 
@@ -34,6 +37,8 @@ if (cursor != null
 The app uses an [interface](https://en.wikipedia.org/wiki/Interface_(Java)) to perform all calculations. To add a new calculator you must first implement [`SuntimesCalculator`](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/java/com/forrestguice/suntimeswidget/calculator/SuntimesCalculator.java), and then publish a [`SuntimesCalculatorDescriptor`](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/java/com/forrestguice/suntimeswidget/calculator/SuntimesCalculatorDescriptor.java).
 
 ### Implementing the Interface
+
+TODO
 
 ### Publishing a Descriptor
 
