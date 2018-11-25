@@ -2,7 +2,7 @@
 
 ## Content Provider
 
-Suntimes (v0.10.0+) publishes a [ContentProvider](https://developer.android.com/reference/android/content/ContentProvider) that permits access to the calculator implementations and supporting configuration data. 
+Suntimes (v0.10.0+) publishes a [ContentProvider](https://developer.android.com/guide/topics/providers/content-providers) that permits access to the calculator implementations and supporting configuration data. 
 
 See the [CalculatorProviderContract](https://github.com/forrestguice/SuntimesWidget/blob/contentprovider/app/src/main/java/com/forrestguice/suntimeswidget/calculator/CalculatorProviderContract.java) for more information.
 
