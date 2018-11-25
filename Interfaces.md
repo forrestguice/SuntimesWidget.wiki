@@ -33,7 +33,17 @@ if (cursor != null
 
 The app uses an [interface](https://en.wikipedia.org/wiki/Interface_(Java)) to perform all calculations. To add a new calculator you must first implement [`SuntimesCalculator`](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/java/com/forrestguice/suntimeswidget/calculator/SuntimesCalculator.java), and then publish a [`SuntimesCalculatorDescriptor`](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/java/com/forrestguice/suntimeswidget/calculator/SuntimesCalculatorDescriptor.java).
 
-The default (built-in) calculators are statically defined in `SuntimesCalculatorDescriptor .initCalculators()`. However, it is also possible to dynamically add/remove calculators without recompiling the app by publishing the descriptor from the `AndroidManifest.xml`.
+### 1. Implementing the Interface
+
+### 2. Publishing a Descriptor
+
+#### A) Publish as a default
+
+The default calculators are defined in SuntimesCalculatorDescriptor`.initCalculators()`. Add a call to `addValue` that initializes your descriptor with the rest of the defaults, then recompile the app.
+
+#### B) Publish as a plugin
+
+It is also possible to dynamically add calculators without recompiling by publishing the descriptor from the `AndroidManifest.xml`.
 
 Create a new project with a single Activity and an implementation of the interface. Supposing our calculator implementation is `MySuntimesCalculator.java`, the project manifest might look like...
 
