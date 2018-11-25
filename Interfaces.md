@@ -30,4 +30,24 @@ if (cursor != null
 }       
 ```
 ## SuntimesCalculator
-TODO
+
+The app uses an [interface](https://en.wikipedia.org/wiki/Interface_(Java)) to perform all calculations. To add a new calculator you must first implement [`SuntimesCalculator`](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/java/com/forrestguice/suntimeswidget/calculator/SuntimesCalculator.java), and then publish a `SuntimesCalculatorDescriptor`.
+
+The default (built-in) calculators are statically defined in `SuntimesCalculatorDescriptor.initCalculators()`. However, it is also possible to dynamically add/remove calculators without recompiling the app by publishing the descriptor from the `AndroidManifest.xml` (of some other apk).
+
+Supposing our calculator implementation is `MySuntimesCalculator.java`, the manifest might look like...
+
+```
+    <activity android:name="com.example.MyCalculatorPlugin">    
+        <meta-data android:name="CalculatorName" android:value="mycalculatorname" />
+        <meta-data android:name="CalculatorDisplayString" android:value="My Calculator" />
+        <meta-data android:name="CalculatorReference" android:value="com.example.MySuntimesCalculator" />
+        <meta-data android:name="CalculatorFeatures" android:value="0,30" />
+        <intent-filter>
+            <action android:name="android.intent.action.RUN" />
+            <category android:name="com.forrestguice.suntimeswidget.SUNTIMES_CALCULATOR" />
+        </intent-filter>
+    </activity>
+```
+
+When the "data source plugins" option (General Settings) is enabled, Suntimes will automatically scan for activities that provide the `RUN` action and attempt to load a descriptor. The `MyCalculatorPlugin` activity itself can be empty, or optionally shown by the launcher to display about info.
