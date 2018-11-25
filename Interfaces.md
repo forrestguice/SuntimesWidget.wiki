@@ -50,6 +50,6 @@ Create a new project with a single Activity and an implementation of the interfa
     </activity>
 ```
 
-...where `CalculatorName`, `CalculatorDisplayString`, `CalculatorReference`, and `CalculatorFeatures` match the values defined by our interface. The `MyCalculatorPlugin` activity itself can be empty, or optionally shown by the launcher to display about info.
+...where `CalculatorName`, `CalculatorDisplayString`, `CalculatorReference`, and `CalculatorFeatures` match the values defined by our implementation. The `MyCalculatorPlugin` activity itself can be empty (or optionally shown by the launcher to display about info).
 
-When the Suntimes "data source plugins" option (in General Settings) is enabled, the app will automatically scan for activities that provide the `RUN` action and attempt to load a descriptor. 
+When the Suntimes "data source plugins" option is enabled, the app will automatically scan for activities that provide the `RUN` action and attempt to load a descriptor. 
