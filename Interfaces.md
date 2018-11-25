@@ -33,9 +33,9 @@ if (cursor != null
 
 The app uses an [interface](https://en.wikipedia.org/wiki/Interface_(Java)) to perform all calculations. To add a new calculator you must first implement [`SuntimesCalculator`](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/java/com/forrestguice/suntimeswidget/calculator/SuntimesCalculator.java), and then publish a [`SuntimesCalculatorDescriptor`](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/java/com/forrestguice/suntimeswidget/calculator/SuntimesCalculatorDescriptor.java).
 
-### 1. Implementing the Interface
+### Implementing the Interface
 
-### 2. Publishing a Descriptor
+### Publishing a Descriptor
 
 #### A) Publish as a default
 
@@ -60,6 +60,8 @@ Create a new project with a single Activity and an implementation of the interfa
     </activity>
 ```
 
-...where `CalculatorName`, `CalculatorDisplayString`, `CalculatorReference`, and `CalculatorFeatures` match the values defined by our implementation. The `MyCalculatorPlugin` activity itself can be empty (or optionally shown by the launcher to display about info).
+...where `CalculatorName`, `CalculatorDisplayString`, `CalculatorReference`, and `CalculatorFeatures` match the values defined by our implementation. The `MyCalculatorPlugin` activity itself can be empty (or optionally shown by the launcher to display "about" info).
 
-When the Suntimes "data source plugins" option is enabled, the app will automatically scan for activities that provide the `RUN` action and attempt to load a descriptor. 
+Compile the new project and install the resulting apk. 
+
+When the `data source plugins` option is enabled, Suntimes will automatically scan for activities that provide the `RUN` action and attempt to load a descriptor. 
