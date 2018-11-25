@@ -35,7 +35,7 @@ The app uses an [interface](https://en.wikipedia.org/wiki/Interface_(Java)) to p
 
 The default (built-in) calculators are statically defined in `SuntimesCalculatorDescriptor .initCalculators()`. However, it is also possible to dynamically add/remove calculators without recompiling the app by publishing the descriptor from the `AndroidManifest.xml`.
 
-Create a new Android Project that implements the interface. Supposing our calculator implementation is `MySuntimesCalculator.java`, the project manifest might look like...
+Create a new project with a single Activity and an implementation of the interface. Supposing our calculator implementation is `MySuntimesCalculator.java`, the project manifest might look like...
 
 ```
     <activity android:name="com.example.MyCalculatorPlugin">    
