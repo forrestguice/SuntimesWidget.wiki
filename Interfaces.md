@@ -5,10 +5,9 @@ A [ContentProvider](https://developer.android.com/guide/topics/providers/content
 
 See the [CalculatorProviderContract](https://github.com/forrestguice/SuntimesWidget/blob/contentprovider/app/src/main/java/com/forrestguice/suntimeswidget/calculator/CalculatorProviderContract.java) for more information.
 
+### An Example 
+Get the time of all full moons occurring between `startDate` to `endDate`.
 ```
-// Example: Full Moon
-// Get all full moons between startDate and endDate (Calendar).
-
 String[] projection = new String[] { COLUMN_MOON_FULL };
 Uri uri = Uri.parse("content://" + AUTHORITY + "/" + QUERY_MOONPHASE + "/" 
         + startDate.getTimeInMillis() + "-" + endDate.getTimeInMillis());    
