@@ -1,15 +1,14 @@
 # Public Interfaces
 
 ## Content Provider
-
-Suntimes (v0.10.0+) publishes a [ContentProvider](https://developer.android.com/guide/topics/providers/content-providers) that permits access to calculator implementations and supporting configuration data. 
+A [ContentProvider](https://developer.android.com/guide/topics/providers/content-providers) permits outside access to implementations of the SuntimesCalculator interface (and supporting configuration data); _since v0.10.0_.
 
 See the [CalculatorProviderContract](https://github.com/forrestguice/SuntimesWidget/blob/contentprovider/app/src/main/java/com/forrestguice/suntimeswidget/calculator/CalculatorProviderContract.java) for more information.
 
 
 >       // Example: Full Moon
 >       // Get all full moons between startDate and endDate (Calendar).
->  
+>
 >       String[] projection = new String[] { COLUMN_MOON_FULL };
 >       Uri uri = Uri.parse("content://" + AUTHORITY + "/" + QUERY_MOONPHASE + "/" 
 >               + startDate.getTimeInMillis() + "-" + endDate.getTimeInMillis());    
