@@ -33,9 +33,9 @@ if (cursor != null
 
 The app uses an [interface](https://en.wikipedia.org/wiki/Interface_(Java)) to perform all calculations. To add a new calculator you must first implement [`SuntimesCalculator`](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/java/com/forrestguice/suntimeswidget/calculator/SuntimesCalculator.java), and then publish a `SuntimesCalculatorDescriptor`.
 
-The default (built-in) calculators are statically defined in `SuntimesCalculatorDescriptor.initCalculators()`. However, it is also possible to dynamically add/remove calculators without recompiling the app by publishing the descriptor from the `AndroidManifest.xml` (of some other apk).
+The default (built-in) calculators are statically defined in `SuntimesCalculatorDescriptor .initCalculators()`. However, it is also possible to dynamically add/remove calculators without recompiling the app by publishing the descriptor from the `AndroidManifest.xml`.
 
-Supposing our calculator implementation is `MySuntimesCalculator.java`, the manifest might look like...
+Create a new Android Project that implements the interface. Supposing our calculator implementation is `MySuntimesCalculator.java`, the project manifest might look like...
 
 ```
     <activity android:name="com.example.MyCalculatorPlugin">    
@@ -50,4 +50,6 @@ Supposing our calculator implementation is `MySuntimesCalculator.java`, the mani
     </activity>
 ```
 
-When the "data source plugins" option (General Settings) is enabled, Suntimes will automatically scan for activities that provide the `RUN` action and attempt to load a descriptor. The `MyCalculatorPlugin` activity itself can be empty, or optionally shown by the launcher to display about info.
+...where `CalculatorName`, `CalculatorDisplayString`, `CalculatorReference`, and `CalculatorFeatures` match the values defined by our interface.
+
+When the "data source plugins" option (in General Settings) is enabled, Suntimes will automatically scan for activities that provide the `RUN` action and attempt to load a descriptor. The `MyCalculatorPlugin` activity itself can be empty, or optionally shown by the launcher to display about info.
