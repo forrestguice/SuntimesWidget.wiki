@@ -6,7 +6,7 @@
 ## Content Provider
 A [ContentProvider](https://developer.android.com/guide/topics/providers/content-providers) permits third-party access to implementations of the SuntimesCalculator interface (and supporting configuration data); _since v0.10.0_.  
 
-See the [CalculatorProviderContract](https://github.com/forrestguice/SuntimesWidget/blob/contentprovider/app/src/main/java/com/forrestguice/suntimeswidget/calculator/CalculatorProviderContract.java) for more information.
+See the [CalculatorProviderContract](https://github.com/forrestguice/SuntimesWidget/blob/develop/app/src/main/java/com/forrestguice/suntimeswidget/calculator/CalculatorProviderContract.java) for more information.
 
 ### An Example 
 ```
