@@ -1,7 +1,12 @@
 # Public Interfaces
 
+* [Intent](#intent)
 * [Content Provider](#content-provider)
 * [SuntimesCalculator](#suntimescalculator)
+
+## Intent
+TODO: (Re)configure activity intent & extras.
+TODO: widget list, theme list
 
 ## Content Provider
 A [ContentProvider](https://developer.android.com/guide/topics/providers/content-providers) permits third-party access to implementations of the SuntimesCalculator interface (and supporting configuration data); _since v0.10.0_.  
