@@ -61,3 +61,17 @@ Ignore all warnings of deprecation and the lack of `download` buttons in the AVD
 2. Create a virtual device using the AVD Manager. When selecting the system image, select "other images". Ignore warnings of deprecation and the missing download links.
 3. Choose from the "Gingerbread" armeabi images until the "next" button enables (this is the only visual indication that the image is available).
 4. Run the emulator; you might need to `adb kill-server` and `adb start-server` before it shows up in the list of devices.
+
+### Testing features that use AlarmManager ###
+
+To get a list active timeouts:<br/> `adb shell dumpsys alarm > alarmdump.txt`<br />
+https://stackoverflow.com/questions/28742884/how-to-read-adb-shell-dumpsys-alarm-output/31600886#31600886
+
+To get the current idle state:<br/> `adb shell dumpsys deviceidle`
+
+To force the device into an idle state:<br/>
+* `adb shell dumpsys battery unplug`
+* `adb shell dumpsys deviceidle force-idle`
+
+To restore the device to the active state:<br/>
+`adb shell dumpsys deviceidle unforce`
