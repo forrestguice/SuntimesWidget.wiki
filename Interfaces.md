@@ -5,6 +5,23 @@
 * [SuntimesCalculator](#suntimescalculator)
 
 ## Intent
+
+To schedule an alarm create an Intent with the `ACTION_SET_ALARM` action.
+```
+Intent intent = new Intent(AlarmClock.ACTION_SET_ALARM);
+intent.putExtra(AlarmClock.EXTRA_MESSAGE, "My Alarm");
+intent.putExtra(AlarmClock.EXTRA_HOUR, hour);
+intent.putExtra(AlarmClock.EXTRA_MINUTES, minutes);
+intent.putExtra(AlarmClockActivity.EXTRA_SOLAREVENT, "SUNRISE");
+startActivity(intent);
+```
+This is the same as scheduling using the Android Alarm Clock, where `EXTRA_MESSAGE`, `EXTRA_HOUR`, and `EXTRA_MINUTES` are expected parameters; https://developer.android.com/reference/android/provider/AlarmClock
+
+The `EXTRA_SOLAREVENT` is a "Suntimes Alarms" feature and will override the hour and minute parameters using the specified solar event. 
+
+The following solar event identifiers are recognized:
+`MORNING_ASTRONOMICAL`, `MORNING_NAUTICAL`, `MORNING_BLUE8`, `MORNING_CIVIL`, `MORNING_BLUE4`, `SUNRISE`, `MORNING_GOLDEN`, `NOON`, `EVENING_GOLDEN`, `SUNSET`, `EVENING_BLUE4`, `EVENING_CIVIL`, `EVENING_BLUE8`, `EVENING_NAUTICAL`, `EVENING_ASTRONOMICAL`, `MOONRISE`, `MOONSET`
+
 TODO: (Re)configure activity intent & extras.
 TODO: widget list, theme list
 
