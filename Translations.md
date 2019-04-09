@@ -10,7 +10,7 @@
 |[Italian](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.9.5/it/activity-main0-dark.png)     | it    |   | 126      | 2018-10-10   | v0.9.3      | v0.9.3    |
 |[Norwegian](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.9.5/nb/activity-main0-dark.png)     | nb    |   | 104      | 2018-11-12   | v0.9.5      | v0.8.3    |
 |[Polish](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.9.5/pl/activity-main0-dark.png)     | pl    |   | 6      | 2018-11-12   | v0.11.1      | v0.2.0    |
-|[Portuguese](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.9.5/pt_br/activity-main0-dark.png)     | pt-BR    |   | 44      | 2019-03-30   | v0.11.2      | v0.11.2    |
+|[Portuguese](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.11.2/pt_br/activity-main0-dark.png)     | pt-BR    |   | 44      | 2019-03-30   | v0.11.2      | v0.11.2    |
 |[Spanish](https://github.com/forrestguice/SuntimesWidget/tree/gh-pages/doc/screenshots/v0.9.5/es_ES/activity-main0-dark.png)    | es-ES |   | 3     | 2018-10-26   | v0.11.1      | v0.6.1    |
 
 ## Credits
