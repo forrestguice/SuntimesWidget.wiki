@@ -1,5 +1,4 @@
-## App
-### Dark Theme
+## Dark Theme
 <img alt="screenshot1" src='https://github.com/forrestguice/SuntimesWidget/blob/gh-pages/doc/screenshots/v0.9.5/en/activity-main0-dark.png' align="center" width="280px" />
 <img alt="screenshot1" src='https://github.com/forrestguice/SuntimesWidget/blob/gh-pages/doc/screenshots/v0.11.3/en/activity-alarms0-dark.png' align="center" width="280px" /><br/><br/>
 
@@ -24,7 +23,7 @@
 
 
 
-### Light Theme
+## Light Theme
 
 <img alt="screenshot1" src='https://github.com/forrestguice/SuntimesWidget/blob/gh-pages/doc/screenshots/v0.9.5/en/activity-main0-light.png' align="center" width="280px" />
 <img alt="screenshot1" src='https://github.com/forrestguice/SuntimesWidget/blob/gh-pages/doc/screenshots/v0.11.3/en/activity-alarms0-light.png' align="center" width="280px" /><br/><br/>
