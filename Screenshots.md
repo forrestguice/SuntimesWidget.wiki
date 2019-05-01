@@ -24,8 +24,8 @@
 
 ### Light Theme
 
-**v0.9.4 \-**<br />
-<img alt="screenshot1" src='https://github.com/forrestguice/SuntimesWidget/blob/gh-pages/doc/screenshots/v0.9.3/en/activity-main0-light.png' align="center" width="280px" />
-
 **v0.9.5 +**<br />
 <img alt="screenshot1" src='https://github.com/forrestguice/SuntimesWidget/blob/gh-pages/doc/screenshots/v0.9.5/en/activity-main0-light.png' align="center" width="280px" />
+
+**v0.9.4 \-**<br />
+<img alt="screenshot1" src='https://github.com/forrestguice/SuntimesWidget/blob/gh-pages/doc/screenshots/v0.9.3/en/activity-main0-light.png' align="center" width="280px" />
