@@ -25,6 +25,8 @@ The `solarevent` extra is a "Suntimes Alarms" feature that will override the hou
 The following solar event identifiers are recognized:
 `MORNING_ASTRONOMICAL`, `MORNING_NAUTICAL`, `MORNING_BLUE8`, `MORNING_CIVIL`, `MORNING_BLUE4`, `SUNRISE`, `MORNING_GOLDEN`, `NOON`, `EVENING_GOLDEN`, `SUNSET`, `EVENING_BLUE4`, `EVENING_CIVIL`, `EVENING_BLUE8`, `EVENING_NAUTICAL`, `EVENING_ASTRONOMICAL`, `MOONRISE`, `MOONSET`
 
+The `latitude`, `longitude`, and `altitude` extras allow overriding the event location (defaults to the app location). If these extras are supplied, the `location_label` extra can also be supplied to set the place name.
+
 ### Others
 TODO: (Re)configure activity intent & extras.
 TODO: widget list, theme list
