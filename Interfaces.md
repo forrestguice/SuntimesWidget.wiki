@@ -22,6 +22,8 @@ See https://developer.android.com/reference/android/provider/AlarmClock.
 The `alarmtype` extra is a _Suntimes Alarms_ feature that overrides the alarm type. The following values are recognized:
 `ALARM` (default), `NOTIFICATION`.
 
+The `timezone` extra is a _Suntimes Alarms_ features indicating a timezoneID should be applied to the hour and minute values. Use special values `Local Mean Time` or `Apparent Solar Time` to specify hours and minutes in solar time.
+
 The `solarevent` extra is a _Suntimes Alarms_ feature that overrides the hour and minute using the specified solar event. 
 
 The following solar event identifiers are recognized:
