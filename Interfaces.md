@@ -8,7 +8,6 @@
 
 ### Alarm Clock
 To schedule an alarm create an Intent with the `ACTION_SET_ALARM` action.
-See https://developer.android.com/reference/android/provider/AlarmClock.
 ```
 Intent intent = new Intent(AlarmClock.ACTION_SET_ALARM);
 intent.putExtra(AlarmClock.EXTRA_MESSAGE, "My Alarm");
@@ -18,13 +17,15 @@ startActivity(intent);
 ```
 This is the same as scheduling using the Android Alarm Clock, where `EXTRA_MESSAGE`, `EXTRA_HOUR`, and `EXTRA_MINUTES` are expected parameters. Other standard extras include; `AlarmClock.EXTRA_VIBRATE`, `AlarmClock.EXTRA_RINGTONE`, `AlarmClock.EXTRA_SKIP_UI`, and `AlarmClock.EXTRA_DAYS`. 
 
-The `alarmtype` extra is a _Suntimes Alarms_ feature. The following values are recognized:
-`ALARM` (default), `NOTIFICATION`
+See https://developer.android.com/reference/android/provider/AlarmClock.
 
-The `solarevent` extra is a _Suntimes Alarms_ feature that will override the hour and minute using the specified solar event. 
+The `alarmtype` extra is a _Suntimes Alarms_ feature that overrides the alarm type. The following values are recognized:
+`ALARM` (default), `NOTIFICATION`.
+
+The `solarevent` extra is a _Suntimes Alarms_ feature that overrides the hour and minute using the specified solar event. 
 
 The following solar event identifiers are recognized:
-`MORNING_ASTRONOMICAL`, `MORNING_NAUTICAL`, `MORNING_BLUE8`, `MORNING_CIVIL`, `MORNING_BLUE4`, `SUNRISE`, `MORNING_GOLDEN`, `NOON`, `EVENING_GOLDEN`, `SUNSET`, `EVENING_BLUE4`, `EVENING_CIVIL`, `EVENING_BLUE8`, `EVENING_NAUTICAL`, `EVENING_ASTRONOMICAL`, `MOONRISE`, `MOONSET`
+`MORNING_ASTRONOMICAL`, `MORNING_NAUTICAL`, `MORNING_BLUE8`, `MORNING_CIVIL`, `MORNING_BLUE4`, `SUNRISE`, `MORNING_GOLDEN`, `NOON`, `EVENING_GOLDEN`, `SUNSET`, `EVENING_BLUE4`, `EVENING_CIVIL`, `EVENING_BLUE8`, `EVENING_NAUTICAL`, `EVENING_ASTRONOMICAL`, `MOONRISE`, `MOONSET`.
 
 ```
 Intent intent = new Intent(AlarmClock.ACTION_SET_ALARM);
