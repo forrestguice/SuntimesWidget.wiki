@@ -6,8 +6,8 @@
 
 ## Intent
 
-* [Alarm Clock](#alarm clock)
-* [Color Picker](#color picker)
+* [Alarm Clock](#alarm-clock)
+* [Color Picker](#color-picker)
 
 ### Alarm Clock
 `com.forrestguice.suntimeswidget.alarmclock.ui.AlarmClockActivity`
