@@ -19,6 +19,10 @@ The app uses the following permissions..
 
 ----
 
+The app declares the `suntimes.permission.READ_CALCULATOR` permission and uses it to secure add-ons. The app uses this permission itself (since `v0.13.2`), and requires that add-ons request this permission during installation. 
+
+----
+
 Versions `0.9.*` of the app contained the following permissions (removed in `v0.10.0`):
 
 |Permission| |Version|
