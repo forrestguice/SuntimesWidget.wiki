@@ -8,6 +8,9 @@
 
 * [Alarm Clock](#alarm-clock)
 * [Color Picker](#color-picker)
+* [Theme List](#theme-list)
+* [Widget List](#widget-list)
+* [Action List](#action-list)
 
 ### Alarm Clock
 `com.forrestguice.suntimeswidget.alarmclock.ui.AlarmClockActivity`
@@ -95,6 +98,20 @@ public void onActivityResult(int requestCode, int resultCode, Intent data)
     }
 }
 ```
+### Theme List
+`com.forrestguice.suntimeswidget.themes.WidgetThemeListActivity`
+
+Requires permission `suntimes.permission.READ_CALCULATOR`.
+
+### Widget List
+`com.forrestguice.suntimeswidget.SuntimesWidgetListActivity`
+
+Requires permission `suntimes.permission.READ_CALCULATOR`.
+
+### Action List
+`com.forrestguice.suntimeswidget.actions.ActionListActivity`
+
+Requires permission `suntimes.permission.READ_CALCULATOR`.
 
 ### Others
 TODO: (Re)configure activity intent & extras.
