@@ -132,14 +132,16 @@ TODO: widget list, theme list
 
 ## Content Provider
 
-A [ContentProvider](https://developer.android.com/guide/topics/providers/content-providers) permits third-party access to implementations of the SuntimesCalculator interface (and supporting configuration data).
+A set of [content provider](https://developer.android.com/guide/topics/providers/content-providers) allow add-on apps to access information managed by the main app.
 
-* [Calculator Provider](calculator-provider)
-* [Theme Provider](theme-provider)
+* [Calculator Provider](#calculator-provider)
+* [Theme Provider](#theme-provider)
 
 ### Calculator Provider
 
 See [CalculatorProviderContract](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/java/com/forrestguice/suntimeswidget/calculator/core/CalculatorProviderContract.java)
+
+This provider permits third-party access to implementations of the SuntimesCalculator interface (and supporting configuration data).
 
 |Calculator Provider|
 | ------------ |
@@ -150,6 +152,8 @@ See [CalculatorProviderContract](https://github.com/forrestguice/SuntimesWidget/
 ### Theme Provider
 
 See [SuntimesThemeContract](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/java/com/forrestguice/suntimeswidget/themes/SuntimesThemeContract.java)
+
+This provider can be used to retrieve user defined colors. It can be used in conjunction with the [Theme List](#theme-list) activity.
 
 |Theme Provider|
 | ------------ |
