@@ -131,9 +131,30 @@ TODO: (Re)configure activity intent & extras.
 TODO: widget list, theme list
 
 ## Content Provider
-A [ContentProvider](https://developer.android.com/guide/topics/providers/content-providers) permits third-party access to implementations of the SuntimesCalculator interface (and supporting configuration data); _since v0.10.0_.  
 
-See the [CalculatorProviderContract](https://github.com/forrestguice/SuntimesWidget/blob/develop/app/src/main/java/com/forrestguice/suntimeswidget/calculator/core/CalculatorProviderContract.java) for more information.
+### [Calculator Provider](calculator-provider)
+
+A [ContentProvider](https://developer.android.com/guide/topics/providers/content-providers) permits third-party access to implementations of the SuntimesCalculator interface (and supporting configuration data).
+
+### Calculator Provider
+
+See [CalculatorProviderContract](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/java/com/forrestguice/suntimeswidget/calculator/core/CalculatorProviderContract.java)
+
+|Calculator Provider|
+| ------------ |
+|URI: `content://suntimeswidget.calculator.provider`|
+|Requires: `suntimes.permission.READ_CALCULATOR`|
+|Added: _v0.10.0_|
+
+### Theme Provider
+
+See [SuntimesThemeContract](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/java/com/forrestguice/suntimeswidget/themes/SuntimesThemeContract.java)
+
+|Theme Provider|
+| ------------ |
+|URI: `content://suntimeswidget.theme.provider`|
+|Requires: `suntimes.permission.READ_CALCULATOR`|
+|Added: _v0.12.8_|
 
 ### An Example 
 ```
