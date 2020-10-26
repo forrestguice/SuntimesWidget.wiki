@@ -6,7 +6,12 @@
 
 ## Intent
 
+* [Alarm Clock](#alarmclock)
+* [Color Picker](#colorpicker)
+
 ### Alarm Clock
+`com.forrestguice.suntimeswidget.alarmclock.ui.AlarmClockActivity`
+
 To schedule an alarm create an Intent with the `ACTION_SET_ALARM` action.
 ```
 Intent intent = new Intent(AlarmClock.ACTION_SET_ALARM);
@@ -46,6 +51,49 @@ intent.putExtra("longitude", -112.0);               // dd (double)
 intent.putExtra("altitude", 1000);                  // meters (double)
 intent.putExtra("location_label", "The Place");     // label (String; may be null)
 startActivity(intent);
+```
+
+### Color Picker
+`com.forrestguice.suntimeswidget.settings.colors.ColorActivity`
+
+To use the color picker create an Intent (either implicit or explicit) with the `Intent.ACTION_PICK` action and a `color://` data uri.
+```
+ArrayList<Integer> recentColors = new ArrayList<>();
+recentColors.add(Color.RED);
+int color = Color.GREEN;
+
+Intent intent = new Intent(Intent.ACTION_PICK);
+intent.setData(Uri.parse("color://" + String.format("#%08X", color)));        // selected color as uri fragment; color://#hexColor
+//intent.putExtra("color", color);                                            // selected color as an int (another way to do same as above)
+
+// may be necessary to make Intent explicit depending on Android version
+//intent.setComponent("com.forrestguice.suntimeswidget", "com.forrestguice.suntimeswidget.settings.colors.ColorActivity");     
+
+intent.putExtra("showAlpha", false);                                          // show alpha slider
+intent.putExtra("recentColors", recentColors);                                // show "recent" palette of colors
+
+startActivityForResult(intent, REQUEST_CODE);
+```
+```
+public void onActivityResult(int requestCode, int resultCode, Intent data)
+{
+    if (resultCode == RESULT_OK && resultCode == REQUEST_CODE)
+    {
+        int color;
+        Uri uri = data.getData();
+        if (uri != null)
+        {
+            try {
+                color = Color.parseColor("#" + uri.getFragment());
+                // color = color data.getIntExtra("color", 0);    // another way to do the same as above
+                onColorPicked(color);    // do something with returned value
+
+            } catch (IllegalArgumentException e) {
+                Log.e("onActivityResult", "bad color uri; " + e);
+            }
+        }
+    }
+}
 ```
 
 ### Others
