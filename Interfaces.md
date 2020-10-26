@@ -8,9 +8,11 @@
 
 * [Alarm Clock](#alarm-clock)
 * [Color Picker](#color-picker)
+* [Action List](#action-list)
+* [Places List](#places-list)
 * [Theme List](#theme-list)
 * [Widget List](#widget-list)
-* [Action List](#action-list)
+* [Settings](#settings)
 
 ### Alarm Clock
 `com.forrestguice.suntimeswidget.alarmclock.ui.AlarmClockActivity`
@@ -98,6 +100,17 @@ public void onActivityResult(int requestCode, int resultCode, Intent data)
     }
 }
 ```
+
+### Action List
+`com.forrestguice.suntimeswidget.actions.ActionListActivity`
+
+Requires permission `suntimes.permission.READ_CALCULATOR`.
+
+### Places List
+`com.forrestguice.suntimeswidget.getfix.PlacesActivity`
+
+Requires permission `suntimes.permission.READ_CALCULATOR`.
+
 ### Theme List
 `com.forrestguice.suntimeswidget.themes.WidgetThemeListActivity`
 
@@ -108,8 +121,8 @@ Requires permission `suntimes.permission.READ_CALCULATOR`.
 
 Requires permission `suntimes.permission.READ_CALCULATOR`.
 
-### Action List
-`com.forrestguice.suntimeswidget.actions.ActionListActivity`
+### Settings
+`com.forrestguice.suntimeswidget.SuntimesSettingsActivity`
 
 Requires permission `suntimes.permission.READ_CALCULATOR`.
 
