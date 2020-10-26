@@ -132,9 +132,10 @@ TODO: widget list, theme list
 
 ## Content Provider
 
-### [Calculator Provider](calculator-provider)
-
 A [ContentProvider](https://developer.android.com/guide/topics/providers/content-providers) permits third-party access to implementations of the SuntimesCalculator interface (and supporting configuration data).
+
+* [Calculator Provider](calculator-provider)
+* [Theme Provider](theme-provider)
 
 ### Calculator Provider
 
@@ -144,7 +145,7 @@ See [CalculatorProviderContract](https://github.com/forrestguice/SuntimesWidget/
 | ------------ |
 |URI: `content://suntimeswidget.calculator.provider`|
 |Requires: `suntimes.permission.READ_CALCULATOR`|
-|Added: _v0.10.0_|
+|Since: _v0.10.0_|
 
 ### Theme Provider
 
@@ -154,7 +155,7 @@ See [SuntimesThemeContract](https://github.com/forrestguice/SuntimesWidget/blob/
 | ------------ |
 |URI: `content://suntimeswidget.theme.provider`|
 |Requires: `suntimes.permission.READ_CALCULATOR`|
-|Added: _v0.12.8_|
+|Since: _v0.12.8_|
 
 ### An Example 
 ```
