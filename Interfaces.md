@@ -124,7 +124,27 @@ Requires permission `suntimes.permission.READ_CALCULATOR`.
 ### Settings
 `com.forrestguice.suntimeswidget.SuntimesSettingsActivity`
 
+||Settings Fragments|
+|--|--|
+|General Prefs|`com.forrestguice.suntimeswidget.SuntimesSettingsActivity$GeneralPrefsFragment`|
+|Alarm Prefs|`com.forrestguice.suntimeswidget.SuntimesSettingsActivity$AlarmPrefsFragment`|
+|Calendar Prefs|`com.forrestguice.suntimeswidget.SuntimesSettingsActivity$CalendarPrefsFragment`|
+|Locale Prefs|`com.forrestguice.suntimeswidget.SuntimesSettingsActivity$LocalePrefsFragment`|
+|Places Prefs|`com.forrestguice.suntimeswidget.SuntimesSettingsActivity$PlacesPrefsFragment`|
+|UI Prefs|`com.forrestguice.suntimeswidget.SuntimesSettingsActivity$UIPrefsFragment`|
+
 Requires permission `suntimes.permission.READ_CALCULATOR`.
+
+```
+Bundle extras = new Bundle();    // show general preference fragment
+extras.putString(PreferenceActivity.EXTRA_SHOW_FRAGMENT, "com.forrestguice.suntimeswidget.SuntimesSettingsActivity$GeneralPrefsFragment");
+extras.putBoolean(PreferenceActivity.EXTRA_NO_HEADERS, true);
+
+Intent intent = new Intent();
+intent.setComponent("com.forrestguice.suntimeswidget", "com.forrestguice.suntimeswidget.SuntimesSettingsActivity");     
+intent.putExtras(extras);
+startActivity(intent);
+```
 
 ### Others
 TODO: (Re)configure activity intent & extras.
