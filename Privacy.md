@@ -13,13 +13,17 @@ The app uses the following permissions..
 |ACCESS_COARSE_LOCATION|To get current location.|v0.1.0|
 |ACCESS_FINE_LOCATION|To get current location (GPS).|v0.1.0|
 |BOOT_COMPLETED|To restore active alarms after reboot.|v0.11.0|
-|READ_EXTERNAL_STORAGE|To play alarm sounds located on the SD card.|v0.11.5|
+|READ_EXTERNAL_STORAGE|To play alarm sounds located on the SD card.|v0.11.5, v0.13.8 (api<=18)|
 |SET_ALARM|To interact with the system AlarmClock app.|v0.1.0|
 |WRITE_EXTERNAL_STORAGE|To export data (places, themes, etc) to file.|v0.2.2 (api<=18)|
 
 ----
 
 The app declares the `suntimes.permission.READ_CALCULATOR` permission and uses it to secure add-ons. The app uses this permission itself (since `v0.13.2`), and requires that add-ons request this permission during installation. 
+
+----
+
+Version `v0.13.8` removed the `READ_EXTERNAL_STORAGE` permission for `api≥19` (replaced with URI permissions).
 
 ----
 
