@@ -7,8 +7,7 @@
 ### F-Droid Links
 * Repository page: https://f-droid.org/en/packages/com.forrestguice.suntimeswidget/
 * Technical info: https://f-droid.org/wiki/page/com.forrestguice.suntimeswidget
-* Build Metadata: https://gitlab.com/fdroid/fdroiddata/blob/master/metadata/com.forrestguice.suntimeswidget.txt
-* Last Build: https://f-droid.org/wiki/index.php?title=com.forrestguice.suntimeswidget/lastbuild&redirect=no
+* Build Metadata: https://gitlab.com/fdroid/fdroiddata/blob/master/metadata/com.forrestguice.suntimeswidget.yml
 * F-Droid Status page: https://f-droid.org/wiki/page/Main_Page
 ---
 
