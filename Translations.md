@@ -7,7 +7,7 @@
 |[French](https://forrestguice.github.io/SuntimesWidget/gallery/fr)     | fr    |   | 159    | 2018-07-05   | v0.8.6      | v0.4.0    |
 |[German](https://forrestguice.github.io/SuntimesWidget/gallery/de)     | de    |   | 152    | 2018-04-15   | v0.8.1      | v0.1.1    |
 |[Hungarian](https://forrestguice.github.io/SuntimesWidget/gallery/hu)  | hu    |   | 353    | 2017-11-18   | v0.5.0      | v0.5.0    |
-|[Italian](https://forrestguice.github.io/SuntimesWidget/gallery/it)     | it    |   | 126      | 2018-10-10   | v0.9.3      | v0.9.3    |
+|[Italian](https://forrestguice.github.io/SuntimesWidget/gallery/it)     | it    |   | 0      | 2018-10-10   | v0.9.3      | v0.13.11    |
 |[Norwegian](https://forrestguice.github.io/SuntimesWidget/gallery/nb)     | nb    |   | 104      | 2018-11-12   | v0.9.5      | v0.8.3    |
 |[Polish](https://forrestguice.github.io/SuntimesWidget/gallery/pl)     | pl    |   | 6      | 2018-11-12   | v0.11.1      | v0.2.0    |
 |[Portuguese](https://forrestguice.github.io/SuntimesWidget/gallery/pt_BR)     | pt-BR    |   | 44      | 2019-03-30   | v0.11.2      | v0.11.2    |
