@@ -17,15 +17,17 @@
 
 ## Credits
 
-* German translation by **<u>Henrik "HerHde" Hüttemann</u>** and **<u>Wolkenschieber</u>**.<br/>
-* Polish and Esperanto translations by **<u>Verdulo</u>**.<br/>
-* French translation by **<u>Jej</u>** and **<u>Aloha</u>**.<br/>
-* Hungarian translation by **<u>Erci</u>**.<br/>
-* Catalan and Spanish translations by **<u><a href="https://github.com/Raulvo">Raulvo</a></u>**.
+* German translation by **<u>Henrik "HerHde" Hüttemann</u>**, **<u>Wolkenschieber</u>**, and **<u>xnumad</u>**.
+* Polish and Esperanto translations by **<u>Verdulo</u>**.
+* French translation by **<u>Jej</u>** and **<u>Aloha</u>**.
+* Hungarian translation by **<u>Erci</u>**.
+* Catalan and Spanish translations by **<u><a href="https://github.com/Raulvo">Raulvo</a></u>** and **<u>gnusuari0</u>**.
 * Basque translation by **<u>beriain</u>**.
 * Norwegian translation by **<u>FTno</u>**.
 * Italian translation by **<u>Matteo Caoduro</u>** and **<u>GiovaGa</u>**.
 * Traditional Chinese translation by **<u><a href=https://github.com/pggdt>ft42</a></u>**.
 * Brazilian Portuguese translation by **<u><a href=https://github.com/netosilva15>NetoSilva</a></u>**.
+* Russian translation by **<u>Ruslan Chintsov</u>**.
+* Dutch translation by **<u>Joppla</u>**.
 
 See the [contribution guidelines](https://github.com/forrestguice/SuntimesWidget/blob/master/CONTRIBUTING.md#addTranslation) for adding new translations.
