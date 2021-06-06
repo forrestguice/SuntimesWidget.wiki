@@ -22,7 +22,7 @@
 * Catalan and Spanish translations by **<u><a href="https://github.com/Raulvo">Raulvo</a></u>**.
 * Basque translation by **<u>beriain</u>**.
 * Norwegian translation by **<u>FTno</u>**.
-* Italian translation by **<u>Matteo Caoduro</u>**.
+* Italian translation by **<u>Matteo Caoduro</u>** and **<u>GiovaGa</u>**.
 * Traditional Chinese translation by **<u><a href=https://github.com/pggdt>ft42</a></u>**.
 * Brazilian Portuguese translation by **<u><a href=https://github.com/netosilva15>NetoSilva</a></u>**.
 
