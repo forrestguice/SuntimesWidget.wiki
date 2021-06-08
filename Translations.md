@@ -5,7 +5,7 @@
 |[Chinese](https://forrestguice.github.io/SuntimesWidget/gallery/zh_TW)    | zh-tw    |   | 258   | 2018-10-26   | v0.9.4      | v0.9.4    |
 |[Dutch](https://forrestguice.github.io/SuntimesWidget/gallery/nl)    | nl    |   | 1     | 2021-03-03   | v0.13.9      | v0.13.8    |
 |[Esperanto](https://forrestguice.github.io/SuntimesWidget/gallery/eo)  | eo    |   | 5      | 2021-05-06   | v0.13.10      | v0.2.0    |
-|[French](https://forrestguice.github.io/SuntimesWidget/gallery/fr)     | fr    |   | 303    | 2018-07-05   | v0.8.6      | v0.4.0    |
+|[French](https://forrestguice.github.io/SuntimesWidget/gallery/fr)     | fr    |   | 195    | 2021-06-07   | v0.13.11      | v0.4.0    |
 |[German](https://forrestguice.github.io/SuntimesWidget/gallery/de)     | de    |   | 288    | 2020-05-20   | v0.12.10      | v0.1.1    |
 |[Hungarian](https://forrestguice.github.io/SuntimesWidget/gallery/hu)  | hu    |   | 518    | 2017-11-18   | v0.5.0      | v0.5.0    |
 |[Italian](https://forrestguice.github.io/SuntimesWidget/gallery/it)     | it    |   | 7      | 2021-06-07   | v0.13.11      | v0.9.3    |
@@ -19,7 +19,7 @@
 
 * German translation by **<u>Henrik "HerHde" Hüttemann</u>**, **<u>Wolkenschieber</u>**, and **<u>xnumad</u>**.
 * Polish and Esperanto translations by **<u>Verdulo</u>**.
-* French translation by **<u>Jej</u>** and **<u>Aloha</u>**.
+* French translation by **<u>Jej</u>**, **<u>Aloha</u>**, and **<u>ldmpub</u>**.
 * Hungarian translation by **<u>Erci</u>**.
 * Catalan and Spanish translations by **<u><a href="https://github.com/Raulvo">Raulvo</a></u>** and **<u>gnusuari0</u>**.
 * Basque translation by **<u>beriain</u>**.
