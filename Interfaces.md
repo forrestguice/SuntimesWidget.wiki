@@ -2,6 +2,7 @@
 
 * [Intent](#intent)
 * [Content Provider](#content-provider)
+* [Addon Interfaces](#addon-interfaces)
 * [SuntimesCalculator](#suntimescalculator)
 
 ## Intent
@@ -152,7 +153,7 @@ TODO: widget list, theme list
 
 ## Content Provider
 
-A set of [content provider](https://developer.android.com/guide/topics/providers/content-providers) allow add-on apps to access information managed by the main app.
+A set of [content providers](https://developer.android.com/guide/topics/providers/content-providers) allow add-on apps to access information managed by the main app.
 
 * [Calculator Provider](#calculator-provider)
 * [Theme Provider](#theme-provider)
@@ -205,6 +206,34 @@ if (cursor != null
     cursor.close();
 }       
 ```
+## Addon Interfaces
+A set of interfaces allow tighter addon integration with the main app. These interfaces are content-provider-contracts defined by Suntimes, and implemented by each addon.
+
+* [Addon Alarms](#addon-alarms)
+* [Addon Calendars](#addon-calendars)
+
+
+### Addon Alarms
+
+Addons can supply custom alarms to SuntimesAlarms; TBD in `v0.14.0`.
+
+
+### Addon Calendars
+
+See [CalendarHelper](https://github.com/forrestguice/SuntimesAddon/blob/master/suntimesaddon/src/main/java/com/forrestguice/suntimes/calendar/CalendarHelper.java)
+
+Addons can supply custom calendars to SuntimesCalendar. 
+
+Addons need to declare the availability of their calendar provider(s) in the manifest with an intent-filter and with meta-data (containing a | delimited list of provider's URI).
+
+```
+<meta-data android:name="SuntimesCalendarReference" android:value="content://calendar.provider1|content://calendar.provider2|..." />
+<intent-filter>
+    <action android:name="suntimes.action.ADD_CALENDAR" />
+    <category android:name="suntimes.SUNTIMES_CALENDAR" />
+</intent-filter>
+```
+
 ## SuntimesCalculator
 
 The app uses an [interface](https://en.wikipedia.org/wiki/Interface_(Java)) to perform all calculations. To add a new calculator you must first implement [`SuntimesCalculator`](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/java/com/forrestguice/suntimeswidget/calculator/core/SuntimesCalculator.java), and then publish a [`SuntimesCalculatorDescriptor`](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/java/com/forrestguice/suntimeswidget/calculator/SuntimesCalculatorDescriptor.java).
