@@ -8,6 +8,12 @@
 
 # Data Sources
 
+Suntimes uses third-party libraries to perform astronomical calculations. 
+
+The <b>data source</b> settings allow for choosing between different libraries (or choosing between different algorithms offered by those libraries). These are advanced settings that affects the speed and accuracy of calculations, and may limit which features are available.
+
+### Available Data Sources
+
 Library                 |     | Description
 ------------------------| --- | ------------
 `sunrisesunsetlib`      | ***<sup>Not Recommended</sup>*** |  Somewhat inaccurate and sometimes buggy. Does not support altitude, seconds-based calculation, solstice, equinox, or sun position. Based on "Almanac for Computers" by the USNO. [github.com/mikereedell/sunrisesunsetlib-java](github.com/mikereedell/sunrisesunsetlib-java)
@@ -24,3 +30,7 @@ A few important details:
 * The `time4j` and `cc` algorithms may differ substantially (up to 10 minutes) from algorithms that do not account for altitude.
 * One difference between the `time4j` and `cc` algorithms is that `cc` only assumes the altitude of the observer by an approximated geodetic model, while `time4j` does it using a spheroid (WGS84) and the assumption of a standard atmosphere (for refraction).
 * None of these algorithms are able to account for local topology (a mountain directly in front of you), or deviating local weather conditions.
+
+### Adding Data Sources
+
+The app can be extended to add additional data sources by implementing the [SuntimesCalculator](https://github.com/forrestguice/SuntimesWidget/wiki/Interfaces#suntimescalculator) interface.
