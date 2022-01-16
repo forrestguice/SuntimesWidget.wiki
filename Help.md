@@ -10,7 +10,7 @@
 
 Library                 |     | Description
 ------------------------| --- | ------------
-`sunrisesunsetlib`      | ***<sup>Not Recommended</sup>*** |  Somewhat inaccurate and sometimes buggy. Does not support GPS altitude, seconds-based calculation, solstice, equinox, or sun position. Based on "Almanac for Computers" by the USNO. [github.com/mikereedell/sunrisesunsetlib-java](github.com/mikereedell/sunrisesunsetlib-java)
+`sunrisesunsetlib`      | ***<sup>Not Recommended</sup>*** |  Somewhat inaccurate and sometimes buggy. Does not support altitude, seconds-based calculation, solstice, equinox, or sun position. Based on "Almanac for Computers" by the USNO. [github.com/mikereedell/sunrisesunsetlib-java](github.com/mikereedell/sunrisesunsetlib-java)
 `ca.rmen.sunrisesunset` | ***<sup>Partially Recommended</sup>*** |   Similar to `sunrisesunsetlib` but with reasonable precision. Does not support altitude, solstice, equinox, or current sun position. Based on the algorithms published by NOAA. [github.com/caarmen/SunriseSunset](github.com/caarmen/SunriseSunset)
 `time4a-simple`         | ***<sup>Not Recommended</sup>*** |   Somewhat inaccurate.  Does not support altitude. Based on "Almanac for Computers" by the USNO.
 `time4a-noaa`           | ***<sup>Partially Recommended</sup>*** |  Same algorithm used by `ca.rmen.sunrisesunset` with reasonable precision. Does not support GPS altitude. Based on the algorithms published by NOAA.
