@@ -10,7 +10,7 @@
 
 Suntimes uses third-party libraries to perform astronomical calculations. 
 
-The <b>data source</b> settings allow for choosing between different libraries (or choosing between different algorithms offered by those libraries). These are advanced settings that affects the speed and accuracy of calculations, and may limit which features are available.
+The <b>data source</b> settings allow for choosing between different libraries (or choosing between different algorithms offered by those libraries). These are advanced settings that affect the speed and accuracy of calculations, and may limit which features are available.
 
 ### Available Data Sources
 
