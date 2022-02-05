@@ -1,5 +1,3 @@
-# Help
-
 # Data Sources
 
 Suntimes uses third-party libraries to perform astronomical calculations. 
@@ -28,3 +26,29 @@ A few important details:
 ### Adding Data Sources
 
 The app can be extended to add additional data sources by implementing the [SuntimesCalculator](https://github.com/forrestguice/SuntimesWidget/wiki/Interfaces#suntimescalculator) interface.
+
+
+# World Map
+
+### Map Backgrounds
+
+The world map can be customized to display a `png` or `jpeg` map background.
+
+* The recommended dimensions are `1024 x 512` or `1024 x 1024` or greater (will be scaled to fit the screen).
+* The default maps have a `white foreground` (landmasses), a `transparent background` (ocean), with a final coloring determined by the app's theme.
+* The graticule and other markings are drawn behind the background image (requires transparency).
+* The background image *must* have the appropriate map projection and center.
+
+World Map | Aspect | Projection | Center | proj4
+----| ------ | -----------| ----- | ---
+Basic | `2:1` | Equidistant Rectangular | `[0,0]` | `+proj=eqc +lat_ts=0 +lat_0=0 +lon_0=0 +x_0=0 +y_0=0 +a=6371007 +b=6371007 +units=m +no_defs`
+Polar [north] | `1:1` | Equidistant Azimuthal | `[90,0]` | `+proj=aeqd +lat_0=90 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs"`
+Polar [south] | `1:1` | Equidistant Azimuthal | `[-90,0]` | `+proj=aeqd +lat_0=-90 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs"`
+Azimuthal Equidistant | `1:1` | Equidistant Azimuthal | `[X,Y]` | `+proj=aeqd +lat_0=CENTER_X +lon_0=CENTER_Y +x_0=0 +y_0=0 +a=6371000 +b=6371000 +units=m +no_defs"` where `CENTER_X` and `CENTER_Y` define the center of the projection.
+
+### Creating Backgrounds
+
+A GIS application (e.g. [QGIS](https://www.qgis.org)) can be used to create new map backgrounds.
+
+The default maps use [vector data](https://github.com/forrestguice/SuntimesWidget/tree/master/app/src/main/artwork/map) from [Natural Earth](https://www.naturalearthdata.com/), and [raster data](https://earthobservatory.nasa.gov/features/BlueMarble) from [Blue Marble: Next Generation](https://visibleearth.nasa.gov/collection/1484/blue-marble). To create a background, the map data needs to be re-projected or warped (see proj4 definitions), and exported to image with the appropriate aspect ratio and format.
+
