@@ -58,9 +58,7 @@ TODO: Add a tutorial for creating an equidistant azimuthal background centered o
 
 ### Download Backgrounds
 
-Map | Backgrounds
+Projection | Map Backgrounds
 ---- | ---- |
-Equidistant Rectangular (Basic) | TODO
-Polar [north] | TODO
-Polar [south] | TODO
-Azimuthal Equidistant | TODO
+Equidistant Rectangular | [![world_topo_bathy_eqc_1024](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_world_topo_bathy_eqc_1024.jpg)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/world_topo_bathy_eqc_1024.jpg) [![land_shallow_topo_eqc_1024](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_land_shallow_topo_eqc_1024.jpg)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/land_shallow_topo_eqc_1024.jpg) [![eo_base_2020_eqc_1024](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_eo_base_2020_eqc_1024.png)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/eo_base_2020_eqc_1024.png) 
+Azimuthal Equidistant | [![world_topo_bathy_aeqd_90,0](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_world_topo_bathy_aeqd_90,0.png)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/world_topo_bathy_aeqd_90,0.png) [![world_topo_bathy_aeqd_-90,0](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_world_topo_bathy_aeqd_-90,0.png)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/world_topo_bathy_aeqd_-90,0.png) [![world_topo_bathy_aeqd_33,-111](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_world_topo_bathy_aeqd_33,-111.png)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/world_topo_bathy_aeqd_33,-111.png)
