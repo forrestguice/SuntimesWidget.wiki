@@ -32,7 +32,7 @@ The app can be extended to add additional data sources by implementing the [Sunt
 
 # World Map
 
-The world map can be configured to display a custom map background.
+Suntimes can be configured to display a custom world map background.
 
 ### Download Backgrounds
 
@@ -43,6 +43,8 @@ Projection | Map Backgrounds (_click for full sized image_)
 ---- | ---- |
 **Equidistant Rectangular** | [![world_topo_bathy_eqc_1024](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_world_topo_bathy_eqc_1024.jpg)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/world_topo_bathy_eqc_1024.jpg) [![land_shallow_topo_eqc_1024](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_land_shallow_topo_eqc_1024.jpg)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/land_shallow_topo_eqc_1024.jpg) [![eo_base_2020_eqc_1024](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_eo_base_2020_eqc_1024.png)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/eo_base_2020_eqc_1024.png) 
 **Equidistant Azimuthal** | [![world_topo_bathy_aeqd_90,0](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_world_topo_bathy_aeqd_90,0.png)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/world_topo_bathy_aeqd_90,0.png) [![world_topo_bathy_aeqd_-90,0](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_world_topo_bathy_aeqd_-90,0.png)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/world_topo_bathy_aeqd_-90,0.png) [![world_topo_bathy_aeqd_33,-111](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_world_topo_bathy_aeqd_33,-111.png)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/world_topo_bathy_aeqd_33,-111.png)
+
+To use backgrounds... Save full sized images somewhere on your device, then open with `Set background`. Suntimes uses URI permissions to access images stored on the sdcard.
 
 ### Creating Backgrounds
 
