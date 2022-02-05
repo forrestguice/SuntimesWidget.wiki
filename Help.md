@@ -28,18 +28,29 @@ A few important details:
 The app can be extended to add additional data sources by implementing the [SuntimesCalculator](https://github.com/forrestguice/SuntimesWidget/wiki/Interfaces#suntimescalculator) interface.
 
 
+***
+
 # World Map
 
-![World Map](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/res/drawable-nodpi/sunposwidget0_3x2_preview.png)
+The world map can be configured to display a custom map background.
 
-### Custom Backgrounds
+### Download Backgrounds
 
-The world map can be customized to display a `png` or `jpeg` map background.
+The following maps are derived from Blue Marble imagery [public domain].
+> NASA Earth Observatory. Blue Marble: Next Generation. https://visibleearth.nasa.gov/view_cat.php?categoryID=1484
 
-* The recommended dimensions are `1024 x 512` or `1024 x 1024` or greater (will be scaled to fit the screen).
-* The [default maps](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/res/drawable-nodpi/worldmap.png) have a `white foreground` (landmasses), a `transparent background` (ocean), with a final coloring determined by the app's theme.
+Projection | Map Backgrounds (_click for full sized image_)
+---- | ---- |
+**Equidistant Rectangular** | [![world_topo_bathy_eqc_1024](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_world_topo_bathy_eqc_1024.jpg)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/world_topo_bathy_eqc_1024.jpg) [![land_shallow_topo_eqc_1024](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_land_shallow_topo_eqc_1024.jpg)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/land_shallow_topo_eqc_1024.jpg) [![eo_base_2020_eqc_1024](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_eo_base_2020_eqc_1024.png)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/eo_base_2020_eqc_1024.png) 
+**Equidistant Azimuthal** | [![world_topo_bathy_aeqd_90,0](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_world_topo_bathy_aeqd_90,0.png)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/world_topo_bathy_aeqd_90,0.png) [![world_topo_bathy_aeqd_-90,0](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_world_topo_bathy_aeqd_-90,0.png)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/world_topo_bathy_aeqd_-90,0.png) [![world_topo_bathy_aeqd_33,-111](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_world_topo_bathy_aeqd_33,-111.png)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/world_topo_bathy_aeqd_33,-111.png)
+
+### Creating Backgrounds
+
+* The background image should be a `png` or `jpeg`, with recommended dimensions `1024 x 512` or `1024 x 1024` or greater (will be scaled to fit the screen).
+* The default maps use [vector data](https://github.com/forrestguice/SuntimesWidget/tree/master/app/src/main/artwork/map) from [Natural Earth](https://www.naturalearthdata.com/), and [raster data](https://earthobservatory.nasa.gov/features/BlueMarble) from [Blue Marble: Next Generation](https://visibleearth.nasa.gov/collection/1484/blue-marble).
+* The [default maps](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/res/drawable-nodpi/worldmap.png) use a `white foreground` (landmasses), and `transparent background` (ocean). The final coloring is determined by the app's theme.
 * The graticule and other markings are drawn behind the background image (requires transparency).
-* The background image *must* have the appropriate map projection and center.
+* The background image *must* have the appropriate map projection, center, and aspect ratio to align correctly.
 
 World Map | Aspect | Projection | Center | proj4
 ----| ------ | -----------| ----- | ---
@@ -48,20 +59,4 @@ Polar [north] | `1:1` | Equidistant Azimuthal | `[90,0]` | `+proj=aeqd +lat_0=90
 Polar [south] | `1:1` | Equidistant Azimuthal | `[-90,0]` | `+proj=aeqd +lat_0=-90 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs"`
 Azimuthal Equidistant | `1:1` | [Equidistant Azimuthal](https://en.wikipedia.org/wiki/Azimuthal_equidistant_projection) | `[LAT,LON]` | `+proj=aeqd +lat_0=LAT +lon_0=LON +x_0=0 +y_0=0 +a=6371000 +b=6371000 +units=m +no_defs"` where `LAT` and `LON` define the center of the projection.
 
-### Create Backgrounds
-
-The default maps use [vector data](https://github.com/forrestguice/SuntimesWidget/tree/master/app/src/main/artwork/map) from [Natural Earth](https://www.naturalearthdata.com/), and [raster data](https://earthobservatory.nasa.gov/features/BlueMarble) from [Blue Marble: Next Generation](https://visibleearth.nasa.gov/collection/1484/blue-marble).
-
-A GIS application (e.g. [QGIS](https://www.qgis.org)) can be used to create new map backgrounds. The map data needs to be re-projected or warped (see proj4 definitions), and exported to image with the appropriate aspect ratio. The final image should be optimized to reduce size (e.g. [pngquant](https://pngquant.org/)). 
-
-TODO: Add a tutorial for creating an equidistant azimuthal background centered on arbitrary coordinates.
-
-### Download Backgrounds
-
-These map backgrounds are derived from "Blue Marble: Next Generation" imagery (public domain).
-> NASA Earth Observatory. Blue Marble: Next Generation. https://visibleearth.nasa.gov/view_cat.php?categoryID=1484
-
-Projection | Map Backgrounds
----- | ---- |
-**Equidistant Rectangular** | [![world_topo_bathy_eqc_1024](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_world_topo_bathy_eqc_1024.jpg)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/world_topo_bathy_eqc_1024.jpg) [![land_shallow_topo_eqc_1024](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_land_shallow_topo_eqc_1024.jpg)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/land_shallow_topo_eqc_1024.jpg) [![eo_base_2020_eqc_1024](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_eo_base_2020_eqc_1024.png)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/eo_base_2020_eqc_1024.png) 
-**Equidistant Azimuthal** | [![world_topo_bathy_aeqd_90,0](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_world_topo_bathy_aeqd_90,0.png)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/world_topo_bathy_aeqd_90,0.png) [![world_topo_bathy_aeqd_-90,0](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_world_topo_bathy_aeqd_-90,0.png)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/world_topo_bathy_aeqd_-90,0.png) [![world_topo_bathy_aeqd_33,-111](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/thumbnails/thumbnail_world_topo_bathy_aeqd_33,-111.png)](https://forrestguice.github.io/SuntimesWidget/doc/worldmap/bluemarble/world_topo_bathy_aeqd_33,-111.png)
+A GIS application (e.g. [QGIS](https://www.qgis.org)) can be used to create new map backgrounds. The map data needs to be re-projected or warped (see proj4 definitions), and exported to an image with the appropriate aspect ratio. The final image should be optimized to reduce its size (e.g. [pngquant](https://pngquant.org/)).
