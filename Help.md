@@ -30,25 +30,37 @@ The app can be extended to add additional data sources by implementing the [Sunt
 
 # World Map
 
-### Map Backgrounds
+![World Map](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/res/drawable-nodpi/sunposwidget0_3x2_preview.png)
+
+### Custom Backgrounds
 
 The world map can be customized to display a `png` or `jpeg` map background.
 
 * The recommended dimensions are `1024 x 512` or `1024 x 1024` or greater (will be scaled to fit the screen).
-* The default maps have a `white foreground` (landmasses), a `transparent background` (ocean), with a final coloring determined by the app's theme.
+* The [default maps](https://github.com/forrestguice/SuntimesWidget/blob/master/app/src/main/res/drawable-nodpi/worldmap.png) have a `white foreground` (landmasses), a `transparent background` (ocean), with a final coloring determined by the app's theme.
 * The graticule and other markings are drawn behind the background image (requires transparency).
 * The background image *must* have the appropriate map projection and center.
 
 World Map | Aspect | Projection | Center | proj4
 ----| ------ | -----------| ----- | ---
-Basic | `2:1` | Equidistant Rectangular | `[0,0]` | `+proj=eqc +lat_ts=0 +lat_0=0 +lon_0=0 +x_0=0 +y_0=0 +a=6371007 +b=6371007 +units=m +no_defs`
+Basic | `2:1` | [Equidistant Rectangular](https://en.wikipedia.org/wiki/Equirectangular_projection) | `[0,0]` | `+proj=eqc +lat_ts=0 +lat_0=0 +lon_0=0 +x_0=0 +y_0=0 +a=6371007 +b=6371007 +units=m +no_defs`
 Polar [north] | `1:1` | Equidistant Azimuthal | `[90,0]` | `+proj=aeqd +lat_0=90 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs"`
 Polar [south] | `1:1` | Equidistant Azimuthal | `[-90,0]` | `+proj=aeqd +lat_0=-90 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs"`
-Azimuthal Equidistant | `1:1` | Equidistant Azimuthal | `[X,Y]` | `+proj=aeqd +lat_0=CENTER_X +lon_0=CENTER_Y +x_0=0 +y_0=0 +a=6371000 +b=6371000 +units=m +no_defs"` where `CENTER_X` and `CENTER_Y` define the center of the projection.
+Azimuthal Equidistant | `1:1` | [Equidistant Azimuthal](https://en.wikipedia.org/wiki/Azimuthal_equidistant_projection) | `[LAT,LON]` | `+proj=aeqd +lat_0=LAT +lon_0=LON +x_0=0 +y_0=0 +a=6371000 +b=6371000 +units=m +no_defs"` where `LAT` and `LON` define the center of the projection.
 
-### Creating Backgrounds
+### Create Backgrounds
 
-A GIS application (e.g. [QGIS](https://www.qgis.org)) can be used to create new map backgrounds.
+The default maps use [vector data](https://github.com/forrestguice/SuntimesWidget/tree/master/app/src/main/artwork/map) from [Natural Earth](https://www.naturalearthdata.com/), and [raster data](https://earthobservatory.nasa.gov/features/BlueMarble) from [Blue Marble: Next Generation](https://visibleearth.nasa.gov/collection/1484/blue-marble).
 
-The default maps use [vector data](https://github.com/forrestguice/SuntimesWidget/tree/master/app/src/main/artwork/map) from [Natural Earth](https://www.naturalearthdata.com/), and [raster data](https://earthobservatory.nasa.gov/features/BlueMarble) from [Blue Marble: Next Generation](https://visibleearth.nasa.gov/collection/1484/blue-marble). To create a background, the map data needs to be re-projected or warped (see proj4 definitions), and exported to image with the appropriate aspect ratio and format.
+A GIS application (e.g. [QGIS](https://www.qgis.org)) can be used to create new map backgrounds. The map data needs to be re-projected or warped (see proj4 definitions), and exported to image with the appropriate aspect ratio. The final image should be optimized to reduce size (e.g. [pngquant](https://pngquant.org/)). 
 
+TODO: Add a tutorial for creating an equidistant azimuthal background centered on arbitrary coordinates.
+
+### Download Backgrounds
+
+Map | Backgrounds
+---- | ---- |
+Equidistant Rectangular (Basic) | TODO
+Polar [north] | TODO
+Polar [south] | TODO
+Azimuthal Equidistant | TODO
