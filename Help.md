@@ -1,3 +1,22 @@
+# Actions
+
+Suntimes can perform user-defined actions when a widget is clicked, or when an alarm or notification is shown or dismissed.
+
+* [Common Intents](https://developer.android.com/guide/components/intents-common)
+* [Intents and Intent Filters (docs)](https://developer.android.com/guide/components/intents-filters)
+
+To add an action... create an Intent by declaring:
+
+Intent | (leave fields empty for an implicit intent)
+---|---
+<u>Action</u>|An action string. <small>e.g. <em>android.intent.action.VIEW</em></small>
+<u>Class</u>|A fully qualified class name. <small>e.g. <em>suntimeswidget.SuntimesActivity</em></small>
+<u>Data</u>|A Uri that contains or points to attached data. <small>e.g. <em>geo:%lat,%lon</em></small>
+<u>Mime</u>|The mime type of attached data (if any).
+<u>Extras</u>|An <em>&amp;</em> delimited string containing extra values. Values may be <em>int</em>, <em>long</em>, <em>double</em>, <em>float</em>, <em>boolean</em> or String. <small>e.g. <em>key1=value1 & int=1 & long=1L & double=1D & float=1F & bool=true & etc=%dm</em></small>
+
+***
+
 # Data Sources
 
 Suntimes uses third-party libraries to perform astronomical calculations. 
