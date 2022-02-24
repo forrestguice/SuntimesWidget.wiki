@@ -9,6 +9,7 @@
 
 ## Intent
 
+* [Main Activity](#main-activity)
 * [Alarm Clock](#alarm-clock)
 * [Color Picker](#color-picker)
 * [Action List](#action-list)
@@ -16,6 +17,22 @@
 * [Theme List](#theme-list)
 * [Widget List](#widget-list)
 * [Settings](#settings)
+
+### Main Activity
+`com.forrestguice.suntimeswidget.SuntimesActivity`
+
+To open the main activity and highlight the time of the next sunset.
+```
+Intent intent = new Intent();
+intent.setComponent("com.forrestguice.suntimeswidget", "com.forrestguice.suntimeswidget.SuntimesActivity");
+intent.setAction("suntimes.action.SEEK_NOTE");
+intent.putExtra("solarevent", "SUNSET");
+startActivity(intent);
+```
+
+The following `solarevent` identifiers are recognized:
+`MORNING_ASTRONOMICAL`, `MORNING_NAUTICAL`, `MORNING_BLUE8`, `MORNING_CIVIL`, `MORNING_BLUE4`, `SUNRISE`, `MORNING_GOLDEN`, `NOON`, `EVENING_GOLDEN`, `SUNSET`, `EVENING_BLUE4`, `EVENING_CIVIL`, `EVENING_BLUE8`, `EVENING_NAUTICAL`, `EVENING_ASTRONOMICAL`, `MOONRISE`, `MOONSET`.
+
 
 ### Alarm Clock
 `com.forrestguice.suntimeswidget.alarmclock.ui.AlarmClockActivity`
