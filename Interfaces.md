@@ -5,6 +5,8 @@
 * [Addon Interfaces](#addon-interfaces)
 * [SuntimesCalculator](#suntimescalculator)
 
+***
+
 ## Intent
 
 * [Alarm Clock](#alarm-clock)
@@ -151,6 +153,8 @@ startActivity(intent);
 TODO: (Re)configure activity intent & extras.
 TODO: widget list, theme list
 
+***
+
 ## Content Provider
 
 A set of [content providers](https://developer.android.com/guide/topics/providers/content-providers) allow add-on apps to access information managed by the main app.
@@ -206,6 +210,9 @@ if (cursor != null
     cursor.close();
 }       
 ```
+
+***
+
 ## Addon Interfaces
 A set of interfaces allow tighter addon integration with the main app. These interfaces are content-provider-contracts defined by Suntimes, and implemented by each addon.
 
@@ -233,6 +240,8 @@ Addons need to declare the availability of their calendar provider(s) in the man
     <category android:name="suntimes.SUNTIMES_CALENDAR" />
 </intent-filter>
 ```
+
+***
 
 ## SuntimesCalculator
 
