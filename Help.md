@@ -9,11 +9,13 @@ To add an action... create an Intent by declaring:
 
 Intent | (leave fields empty for an implicit intent)
 ---|---
-<u>Action</u>|An action string. <small>e.g. <em>android.intent.action.VIEW</em></small>
-<u>Class</u>|A fully qualified class name. <small>e.g. <em>suntimeswidget.SuntimesActivity</em></small>
-<u>Data</u>|A Uri that contains or points to attached data. <small>e.g. <em>geo:%lat,%lon</em></small>
-<u>Mime</u>|The mime type of attached data (if any).
-<u>Extras</u>|An <em>&amp;</em> delimited string containing extra values. Values may be <em>int</em>, <em>long</em>, <em>double</em>, <em>float</em>, <em>boolean</em> or String. <small>e.g. <em>key1=value1 & int=1 & long=1L & double=1D & float=1F & bool=true & etc=%dm</em></small>
+<u>Action</u>|An action string. <small>e.g. [android.intent.action.ACTION_VIEW](https://developer.android.com/reference/android/content/Intent#ACTION_VIEW)</small>
+<u>Class</u>|A fully qualified class name (case-sensitive). This must be a complete definition that includes both the package and class name. <br/>The class is required for <em>explicit intents</em> - leave it blank to allow the system to decide which class to launch. <br/><small>e.g `net.osmand.plus.activities.MapActivity`</small>
+<u>Data</u>|A Uri that contains or points to attached data. <small>e.g. `geo:30,31`. Limited `%`substitutions are supported. e.g. `geo:%lat,%lon`</small>
+<u>Mime</u>|The mime type of attached data (if applicable). Leave blank for most types of data.
+<u>Extras</u>|An `&` delimited string containing key-value pairs. Values may be <em>Strings</em>, <em>int</em>, <em>long</em>, <em>double</em>, <em>float</em>, or <em>boolean</em>. Limited `%`substitutions are supported. <br/><small>e.g. `key1="some string" & key2=1 & key3=1L & key4=1D & key5=1F & key6=true & key7=%dm`</small>
+
+An app that displays [package info](https://f-droid.org/en/packages/com.oF2pks.applicationsinfo/) is useful for discovering Activities, which can then be launched with an explicit intent.
 
 ***
 
