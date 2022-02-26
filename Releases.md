@@ -5,9 +5,10 @@
 [![GitHub Release Date](https://img.shields.io/github/release-date/forrestguice/suntimeswidget.svg)]()
 
 ### F-Droid Links
-* Repository page: https://f-droid.org/en/packages/com.forrestguice.suntimeswidget/
+* F-Droid Status: https://monitor.f-droid.org/builds
+* App page: https://f-droid.org/en/packages/com.forrestguice.suntimeswidget/
 * Build Metadata: https://gitlab.com/fdroid/fdroiddata/blob/master/metadata/com.forrestguice.suntimeswidget.yml
-* F-Droid Status page: https://monitor.f-droid.org/builds
+* Build Logs: e.g. https://monitor.f-droid.org/builds/log/com.forrestguice.suntimeswidget/84
 ---
 
 # Release Cycle
@@ -22,19 +23,20 @@ There isn't a set release cycle, but commits to master should be tagged _early a
 
 ## To Cut a Release
 
-1. create a release branch (`prep-release-v#`).
-2. increment `versionCode` and `versionName`; commit.
-3. update the changelog; add `versionName` and `releaseDate`; commit;
-4. run lint: fix major errors/warnings; commit.
-5. build w/ cmd line: `gradlew build`; confirm the build completes without errors (_lintVitalRelease succeeds_).
-6. install and test the signed release apk on an actual device.
-   * if there's a bug.. fix it on the `master` branch, sync the `prep-release` branch, and retest the build (repeat 4, 5, and 6 until happy).
-7. create a pull request; merge `prep-release` into `master` (and cleanup / delete it).
-8. draft a new release; in the release notes summarize the major entries to the changelog (highlights only).
-9. publish the release; each release is tagged with `v<major>.<minor>.<patch>`.
-10. wait for fdroid to detect the new release; monitor the fdroid wiki page for build errors (https://f-droid.org/wiki/index.php?title=com.forrestguice.suntimeswidget/lastbuild&redirect=no).
-11. (optional) create a `signed release apk` (using your personal developer key); update the release.
-12. (optional) if creating a `signed release apk`, attach your GPG signature to `ALL` download artifacts (https://wiki.debian.org/Creating%20signed%20GitHub%20releases); update the release.
+1. create a release branch; `release-v#`.
+2. update `app/build.gradle`; increment `versionCode` and `versionName`; commit.
+3. update `CHANGELOG.md`; add an entry for `versionName` and list all changes; commit.
+4. add `fastlane/metadata/android/en-US/changelogs/<versionCode>.txt` and list major highlights; commit.
+5. build: run `gradlew build`; confirm the build completes without errors (_lintVitalRelease_ must succeed).
+6. lint: examine `app/build/reports/lint-results.html`; fix any major errors/warnings; commit.
+7. create a pull request; link issues from the tracker; merge `release-v#` into `master` (and cleanup / delete it).
+8. tag a release `v<major>.<minor>.<patch>`; copy entries from the changelog into the release notes (highlights only).
+9. wait for F-Droid (it takes about a week); the [metadata](https://gitlab.com/fdroid/fdroiddata/blob/master/metadata/com.forrestguice.suntimeswidget.yml) will be modified when the release is detected, and [build logs](https://monitor.f-droid.org/builds/log/com.forrestguice.suntimeswidget/84) made available when it is eventually built.
+
+F-Droid is responsible for building and publishing the app, so the following steps are optional:
+
+10. (optional) create a `signed release apk` (personal developer key); update the release.
+11. (optional) attach GPG signatures to `ALL` download artifacts (https://wiki.debian.org/Creating%20signed%20GitHub%20releases); update the release. 
 
 ## To Generate Screenshots
 
