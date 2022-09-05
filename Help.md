@@ -56,6 +56,7 @@ Suntimes supports limited `%`substitutions, a set of tags that are replaced with
 Substitutions may be used within widget title text, or within action data or extras.
 
 <b>Date/Time:</b>
+* `%t` for time zone (id) (e.g. US/Arizona)
 * `%d` for formatted date (e.g. February 12)
 * `%dd` for day (short) (e.g. Mon)
 * `%dD` for day (long) (e.g. Monday)
@@ -70,9 +71,8 @@ Substitutions may be used within widget title text, or within action data or ext
 * `%lon` for longitude
 * `%lel` for elevation (e.g. 385 meters)
 
-<b>Data:</b>
+<b>Misc:</b>
 * `%s` for data source (e.g. sunrisesunsetlib)
-* `%t` for time zone (id) (e.g. US/Arizona)
 * `%id` for appWidgetID
 
 <b>Sun Widgets:</b>
