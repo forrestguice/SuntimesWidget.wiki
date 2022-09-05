@@ -48,6 +48,55 @@ A few important details:
 
 The app can be extended to add additional data sources by implementing the [SuntimesCalculator](https://github.com/forrestguice/SuntimesWidget/wiki/Interfaces#suntimescalculator) interface.
 
+***
+
+# Data Substitutions
+
+Suntimes supports limited `%`substitutions, a set of tags that are replaced with values from the data set.<br/>
+Substitutions may be used within widget title text, or within action data or extras.
+
+<b>Date/Time:</b>
+* `%d` for formatted date (e.g. February 12)
+* `%dd` for day (short) (e.g. Mon)
+* `%dD` for day (long) (e.g. Monday)
+* `%dY` for year (e.g. 2018)
+* `%dt` for formatted time (of last update)
+* `%dT` for formatted time with seconds (of last update)
+* `%dm` for time in milliseconds (of last update)
+
+<b>Location:</b>
+* `%loc` for label (e.g. Phoenix)
+* `%lat` for latitude
+* `%lon` for longitude
+* `%lel` for elevation (e.g. 385 meters)
+
+<b>Data:</b>
+* `%s` for data source (e.g. sunrisesunsetlib)
+* `%t` for time zone (id) (e.g. US/Arizona)
+* `%id` for appWidgetID
+
+<b>Sun Widgets:</b>
+* `%m` for mode (short) (e.g. Civil)
+* `%M` for mode (long) (e.g. Civil Twilight)
+* `%o` for order (e.g. Last/Next, Today)
+
+<b>Moon Widgets:</b>
+* `%i` for moon illumination (e.g. 25%)
+* `%M` for moon phase (e.g. Waxing Crescent)
+* `%o` for order (e.g. Last/Next, Today)
+
+<b>Solstice Widgets:</b>
+* `%m` for mode (short) (e.g. Solstice)
+* `%M` for mode (long) (e.g. Winter Solstice)
+* `%o` for order (e.g. Closest Event, Upcoming Event)
+
+### Examples
+
+`%loc`, `%M`, or `%t` can be used to include the location name, event name, or time zone as part of a widget's title.
+
+`%dm` can be used to pass time (milliseconds) as part of an action; e.g. uri `content://com.android.calendar/time/%dm` opens the calendar app.
+
+`%lat` and `%lon` can be used to pass the location as part of an action; e.g. uri `geo:%lat,%lon` opens the map app.
 
 ***
 
