@@ -64,6 +64,8 @@ Substitutions may be used within widget title text, or within action data or ext
 * `%dt` for formatted time (of last update)
 * `%dT` for formatted time with seconds (of last update)
 * `%dm` for time in milliseconds (of last update)
+* `%eot` for formatted 'equation of time' (of last update)
+* `%eot_m` for 'equation of time' milliseconds (of last update)
 
 <b>Location:</b>
 * `%loc` for label (e.g. Phoenix)
