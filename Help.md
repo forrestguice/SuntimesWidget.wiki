@@ -125,7 +125,7 @@ where `<event>` is:
 
 `%loc`, `%M`, or `%t` can be used to include the location name, event name, or time zone as part of a widget's title.
 
-`%dm` can be used to pass time (milliseconds) as part of an action; e.g. uri `content://com.android.calendar/time/%dm` opens the calendar app.
+`%dm` and `%em@<event>` can be used to pass time (milliseconds) as part of an action; e.g. uri `content://com.android.calendar/time/%dm` opens the calendar app.
 
 `%lat` and `%lon` can be used to pass the location as part of an action; e.g. uri `geo:%lat,%lon` opens the map app.
 
