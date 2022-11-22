@@ -81,6 +81,35 @@ Substitutions may be used within widget title text, or within action data or ext
 * `%m` for mode (short) (e.g. Civil)
 * `%M` for mode (long) (e.g. Civil Twilight)
 * `%o` for order (e.g. Last/Next, Today)
+* `%eA@<event>` event angle
+* `%em@<event>` event milliseconds
+* `%et@<event>` event formatted time
+* `%eT@<event>` event formatted time (with seconds)
+
+where `<event>` is:
+<table>
+<tr><th>Sun Widgets</th><th>Sun Position Widgets</th></tr>
+<tr><td>
+
+||`<event>`|
+|--|--|
+|rising|`sr`|
+|setting|`ss`|
+|noon|`sn`|
+
+</td><td>
+
+||rising|setting|
+|--|--|--|
+|civil twilight|`cr`|`cs`|
+|nautical twilight|`nr`|`ns`|
+|astronomical twilight|`ar`|`as`|
+|blue hour 4deg|`b4r`|`b4s`|
+|blue hour 8deg|`b8r`|`b8s`|
+|golden hour|`gr`|`gs`|
+
+</td></tr> 
+</table>
 
 <b>Moon Widgets:</b>
 * `%i` for moon illumination (e.g. 25%)
