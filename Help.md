@@ -97,10 +97,13 @@ Substitutions may be used within widget title text, or within action data or ext
 * `%m` for mode (short) (e.g. Civil)
 * `%M` for mode (long) (e.g. Civil Twilight)
 * `%o` for order (e.g. Last/Next, Today)
-* `%eA@<event>` event angle
 * `%em@<event>` event milliseconds
 * `%et@<event>` event formatted time
 * `%eT@<event>` event formatted time (with seconds)
+* `%eA@<event>` event altitude
+* `%eZ@<event>` event azimuth
+* `%eD@<event>` event declination
+* `%eR@<event>` event right ascension
 
 where `<event>` is:
 <table>
