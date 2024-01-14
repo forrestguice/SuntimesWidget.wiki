@@ -33,7 +33,7 @@ Money will be saved and periodically applied to the cost of development. It will
 
 As an example, my current (budget) Android phone was purchased using these funds, and I hope to eventually replace an aging laptop.
 
-> How much has been donated?
+> How much has been collected?
 
 Unfortunately choosing to pay for "free software" is relatively rare.<br/>
 As of December 2023, after 7+ years of development (and a small purchase or two), the balance is just over $500.
