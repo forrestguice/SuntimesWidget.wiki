@@ -20,14 +20,23 @@ and golden hour, the solstices and equinoxes, moonrise and moonset, moon phases 
 
 ## Donations
 
+Do you find value in this app? `Please pay what you feel.` 
 
-Do you find value in this app? `Pay what you feel.`
 
 [![paypal](https://www.paypalobjects.com/webstatic/en_US/i/btn/png/silver-rect-paypal-26px.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NZJ5FJBCKY6K2) 
-&nbsp;[![Flattr this git repo](http://api.flattr.com/button/flattr-badge-large.png)](https://flattr.com/submit/auto?user_id=forrestguice&url=https://github.com/forrestguice/SuntimesWidget&title=Suntimes&tags=github&category=software)
 
-I want to express my thanks to those who have sent me something. This is a very meaningful gesture and greatly appreciated.
+> How are donations spent?
 
+Money will be saved and periodically applied to the cost of development. It will be used to replace aging devices (phones, tablets, etc), and other necessary development tools.
+
+As an example, my current (budget) Android phone was purchased using these funds, and I hope to eventually replace an aging laptop.
+
+> How much has been donated?
+
+Unfortunately paying for "free software" is relatively rare.<br/>
+As of December 2023, after 7+ years of development (and a small purchase or two), the balance finally exceeds ~$500.
+
+Many people have given the "price of a binary" to help reach this amount. A handful of individuals have even donated repeatedly, or given even more generously. Whatever the amount, I am very grateful to receive this money.
 
 
 ## Philosophy
