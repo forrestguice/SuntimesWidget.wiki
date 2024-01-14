@@ -25,6 +25,8 @@ Do you find value in this app? `Please pay what you feel.`
 
 [![paypal](https://www.paypalobjects.com/webstatic/en_US/i/btn/png/silver-rect-paypal-26px.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NZJ5FJBCKY6K2) 
 
+<noscript><a href="https://liberapay.com/forrestguice/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a></noscript>
+
 > How are donations spent?
 
 Money will be saved and periodically applied to the cost of development. It will be used to replace aging devices (phones, tablets, etc), and other necessary development tools.
@@ -33,10 +35,10 @@ As an example, my current (budget) Android phone was purchased using these funds
 
 > How much has been donated?
 
-Unfortunately paying for "free software" is relatively rare.<br/>
-As of December 2023, after 7+ years of development (and a small purchase or two), the balance finally exceeds ~$500.
+Unfortunately choosing to pay for "free software" is relatively rare.<br/>
+As of December 2023, after 7+ years of development (and a small purchase or two), the balance is just over $500.
 
-Many people have given the "price of a binary" to help reach this amount. A handful of individuals have even donated repeatedly, or given even more generously. Whatever the amount, I am very grateful to receive this money.
+Many people have given the "price of a binary" to help reach this amount. A few individuals have donated repeatedly, or given even more generously. Whatever the amount, I am very grateful to receive this money.
 
 
 ## Philosophy
