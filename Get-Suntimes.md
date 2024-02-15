@@ -3,7 +3,7 @@
 <u><b>Installation using an F-Droid client is recommended</b></u>.<br/>
 Suntimes is available from [F-Droid](https://f-droid.org/en/docs/Get_F-Droid/), an installable catalogue of FOSS (Free and Open Source Software) applications for the Android platform.
 
-In addition to being part of the official F-Droid repository, Suntimes related apps can be installed from:
+In addition to being part of the [official F-Droid repository](https://f-droid.org/en/packages/com.forrestguice.suntimeswidget/), Suntimes related apps can be installed from:
 * [https://forrestguice.codeberg.page/SuntimesApps/repo](https://forrestguice.codeberg.page/SuntimesApps/repo)
 * [https://forrestguice.github.io/SuntimesApps/repo](https://forrestguice.github.io/SuntimesApps/repo)
 
