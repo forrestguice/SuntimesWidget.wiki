@@ -7,5 +7,5 @@ In addition to being included in the [official F-Droid repository](https://f-dro
 * [https://forrestguice.github.io/SuntimesApps/repo](https://forrestguice.github.io/SuntimesApps/repo)
 
 These repositories [can be added](https://f-droid.org/en/tutorials/add-repo/) to your F-Droid client as an alternate download source.<br/>
-*Note: these additional repos are the same and differ only in their hosting and location.*
+*Note: these additional repos are the same and differ only in their hosting.*
 
